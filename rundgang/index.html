@@ -1,0 +1,85 @@
+<!-- Gelaendeform: GeoBasis-DE/LVermGeo SH/CC BY 4.0, veraendert. Texturen, Himmel und einige Pflanzen: Poly Haven, CC0. three.js und three-mesh-bvh: MIT. -->
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>Haus am Hang · Rundgang · Paul Knutzen</title>
+  <style>:root{font:16px/1.4 -apple-system,SF Pro Display,BlinkMacSystemFont,Segoe UI,sans-serif;color:#233531;background:#f7f5ef;--links:max(env(safe-area-inset-left), 18px);--rechts:max(env(safe-area-inset-right), 18px);--oben: max(env(safe-area-inset-top), 18px);--unten:max(env(safe-area-inset-bottom), 20px);--glas:rgba(255,254,249,.88);--akzent:#284d44;--schatten:0 6px 32px #1626171c, 0 1px 5px #17221512}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}[hidden]{display:none!important}body,h1,h2,p{margin:0}body{overflow:hidden;overscroll-behavior:none;user-select:none}button,input{font:inherit;color:inherit;accent-color:var(--akzent)}button{background:transparent;min-width:44px;min-height:44px;padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:9px;white-space:nowrap;border:none;border-radius:14px;font-size:14px;font-weight:550;touch-action:manipulation;transition:background .16s,color .16s,transform .16s}@media(hover:hover){button:hover{background:#29473610}}button:active{transform:scale(.97)}button:focus-visible,input:focus-visible{outline:3px solid #986627;outline-offset:-3px}button[aria-pressed=true],button.primaer{background:var(--akzent);color:#fff}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}.glas,#wahl button:not(.primaer){background:var(--glas);backdrop-filter:blur(24px) saturate(130%);-webkit-backdrop-filter:blur(24px) saturate(130%);border:1px solid #ffffff90;box-shadow:var(--schatten);border-radius:20px}#bild,#schilder,#schleier,#laden,#start{position:fixed;inset:0;width:100%;height:100%}#bild{touch-action:none;outline:none;cursor:grab}#bild:active{cursor:grabbing}#schilder,#schleier,#start{pointer-events:none;overflow:hidden}#schleier{background:#f7f5ef;opacity:0}#laden{background:#f7f5ef;z-index:10;display:grid;justify-items:center;align-content:center;gap:20px}.zeichen svg{width:52px;height:52px;stroke-width:1}#laden h1{font-size:36px}#laden p{font-size:14px;color:#57635f;max-width:80vw}progress{appearance:none;border:0;height:3px;width:200px;border-radius:9px;overflow:hidden}progress::-webkit-progress-bar{background:#d9ded6}progress::-webkit-progress-value{background:var(--akzent)}#start{display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:calc(var(--oben) + 3vh) var(--rechts) calc(var(--unten) + 4vh) var(--links);text-align:center;background:linear-gradient(#fffcf0c9,transparent 30%,transparent 72%,#151f1d38)}h1{font-weight:550;font-size:clamp(42px,5vw,76px);line-height:1.12;letter-spacing:-.055em}#start p{margin-top:9px;font-size:15px;letter-spacing:.015em}#wahl{pointer-events:auto;display:flex;gap:12px}#wahl button{font-size:17px;padding:0 28px;min-height:60px;box-shadow:var(--schatten);border-radius:20px}#oben{position:fixed;top:var(--oben);left:var(--links);right:var(--rechts);display:flex;justify-content:space-between;align-items:center;pointer-events:none}#oben button{pointer-events:auto;border-radius:30px}#info{padding:0}#raum,#hinweis{position:fixed;left:50%;transform:translate(-50%);font-size:15px;padding:11px 18px;border-radius:30px;text-align:center;pointer-events:none}#raum{top:var(--oben);font-weight:600;white-space:nowrap}#raum span{margin-left:12px;color:#52635d;font-weight:400}#hinweis{width:max-content;max-width:88vw;bottom:calc(var(--unten) + 88px);color:#fff;background:#152a24d9;font-size:14px}#unten{position:fixed;bottom:var(--unten);left:var(--links);right:var(--rechts);display:flex;flex-direction:column;gap:10px;align-items:center;pointer-events:none}#unten>*{pointer-events:auto;max-width:100%}nav{display:flex;padding:5px;gap:2px;overflow:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav button{flex:none}#leiste button{font-size:13px}#menue button{flex-direction:column;gap:3px;font-size:12px;min-width:76px;min-height:58px}#tafel{width:380px;max-height:calc(100dvh - var(--oben) - var(--unten) - 142px);overflow:auto;overscroll-behavior:contain}.kopf{position:sticky;top:0;background:#fcfbf7f5;display:flex;align-items:center;justify-content:space-between;padding:7px 8px 7px 20px;z-index:1}.kopf button{padding:0}h2{font-size:19px;font-weight:600;letter-spacing:-.03em}#inhalt{padding:0 16px 16px;font-size:15px}#inhalt p{padding:9px 4px;color:#4e6059}#inhalt h3{margin:14px 5px 5px;font-size:13px;font-weight:600;color:#597169}.zeile{display:flex;width:100%;justify-content:space-between;padding:0 6px;border-bottom:1px solid #28372f10;border-radius:6px;font-size:15px}.zeile span{color:#65756e;font-weight:400}@media(max-width:680px){:root{--links:max(env(safe-area-inset-left),9px);--rechts:max(env(safe-area-inset-right),9px);--unten:max(env(safe-area-inset-bottom),12px) }#heim{font-size:0;gap:0;padding:0}#wahl{flex-direction:column;width:min(100%,300px)}#wahl button{min-height:54px}#raum{font-size:13px;padding:12px}#menue button{padding:0 6px;min-width:62px;font-size:11px}#leiste button{padding:0 11px}}@media(max-height:520px){:root{--oben:8px;--unten:max(env(safe-area-inset-bottom),8px) }#start{padding-block:var(--oben) var(--unten)}#start h1{font-size:32px}#start p{font-size:13px;margin:0}#wahl button{min-height:46px;font-size:15px}#menue button{flex-direction:row;min-height:44px;min-width:44px;padding:0 10px}#unten{gap:5px}#tafel{max-height:calc(100dvh - var(--oben) - var(--unten) - 70px)}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}#pad{display:none;position:fixed;left:calc(var(--links) + 10px);bottom:calc(var(--unten) + 104px);width:120px;height:120px;touch-action:none;align-items:center;justify-content:center;border-radius:50%;border:1px solid #fff9;background:#172a2326;backdrop-filter:blur(8px)}#pad:before,#pad:after{content:"";position:absolute;width:86%;height:24%;border-radius:30px;background:#ffffff40}#pad:after{transform:rotate(90deg)}#pad div{width:48px;height:48px;background:#fffcf5e6;box-shadow:var(--schatten);border-radius:50%;z-index:1}@media(any-pointer:coarse){#pad{display:flex}}.schild{position:absolute;top:0;left:0;padding:5px 10px;white-space:nowrap;font-size:12px;font-weight:600;color:#182f2a;background:#fffef6ed;box-shadow:0 2px 8px #19292429;border-radius:10px}.raumschild{pointer-events:auto;flex-direction:column;gap:0;line-height:1.35}.raumschild:hover{background:#fff}.raumschild span{color:#57635f;font-weight:450}.schild.verschoben:before{content:"";position:absolute;width:var(--laenge);height:1px;z-index:-2;background:#243a3399;top:50%;left:50%;transform-origin:left;transform:rotate(var(--winkel))}@media(max-width:600px){.schild{font-size:11px;padding:3px 6px}}#filmleiste{width:min(530px,100%);align-items:center}#fortschritt{flex:1;min-width:44px;margin-inline:6px;height:44px;cursor:pointer}#pause{min-width:88px}.film #oben>:not(#raum),.film #unten,.film #hinweis,.film #pad,.film #schilder{display:none!important}.film #bild{cursor:none}@keyframes einblenden{0%{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:no-preference){body:not(.tour) #raum{animation:einblenden .25s ease-out}}@media(max-width:740px)and (min-height:521px){#wahl{flex-direction:column;width:min(100%,300px);gap:8px}#wahl button{min-height:50px}}@media(max-height:520px){#wahl{flex-direction:row;width:auto;gap:6px}#wahl button{padding:0 12px}}@media(max-width:460px){#filmleiste button{min-width:56px;padding:0 8px;font-size:13px}}#werkzeuge{pointer-events:auto;display:flex;padding:2px;border-radius:30px}#werkzeuge button{padding:0}.tage,.zeit{display:flex;align-items:center;justify-content:space-between;gap:3px}.tage{background:#17322009;border-radius:14px}.tage button{padding:0 6px;flex:auto;font-size:13px}.zeit{margin-top:14px;padding-left:6px;font-size:22px;font-variant-numeric:tabular-nums}.zeit button{background:#1732200c}.zeit button[aria-pressed=true]{background:#253f5b}.zeiten input{width:100%;min-height:44px;margin:0;cursor:pointer}.zeiten small{display:block;text-align:center;color:#4e6059}#inhalt .eintrag{justify-content:flex-start;gap:16px;min-height:52px}@media(max-width:680px){#raum{top:calc(var(--oben) + 56px)}.film #raum{top:var(--oben)}#menue{width:100%;justify-content:space-between;gap:0}#menue button{font-size:10px;min-width:44px;padding:0 3px;flex:1 0 auto}}@media(max-height:520px){#menue button{flex-direction:column;gap:1px;min-height:48px}}@media(max-width:370px){.tage button{font-size:12px;padding:0 3px}}.raumschild{font-size:11.5px;font-weight:550;line-height:1.25;padding:3px 8px;border-radius:9px;background:transparent;box-shadow:none;isolation:isolate}.raumschild:after{content:"";position:absolute;inset:5px 0;background:#fffef5e8;box-shadow:0 1px 5px #1e302521;border-radius:9px;z-index:-1}.raumschild:hover:after{background:#fff}.raumschild span{font-size:10.5px}@media(max-width:600px){.raumschild{font-size:10px;padding:2px 5px}}#linien{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;stroke:#253b34;stroke-width:1.35;filter:drop-shadow(0 0 1.2px white) drop-shadow(0 0 1px white)}#linien circle{fill:#fff;stroke-width:2}.masszahl{display:flex;flex-direction:column;text-align:center;font-variant-numeric:tabular-nums;background:#16352fef;color:#fff}.masszahl span{font-size:10px;font-weight:400;color:#f3f5ef}.masszahl.gemessen{background:#fff;color:#183e36;font-size:14px}.messen #bild{cursor:crosshair}.messen .raumschild,.messen #leiste{display:none}#messleiste{display:flex;align-items:center;gap:10px;padding:4px 5px 4px 16px;font-size:14px}#messleiste button{background:var(--akzent);color:#fff}#legende{position:fixed;left:var(--links);top:calc(var(--oben) + 60px);font-size:13px;gap:13px}#legende span{display:flex;gap:6px;align-items:center}#legende span:before{content:"";width:12px;height:12px;border-radius:4px;background:#9ca5a8}#legende span:nth-child(2):before{background:#e9a46c}#legende svg{width:16px}.film #legende{display:none}label.zeile{align-items:center;min-height:48px;cursor:pointer}label input{width:22px;height:22px}@media(max-width:680px){#raum:not([hidden])~#legende{top:calc(var(--oben) + 106px)}}#galerie{position:fixed;width:100%;height:100%;max-width:none;max-height:none;background:#141a19;color:#fff;border:none;margin:0;padding:var(--oben) var(--rechts) var(--unten) var(--links);touch-action:pan-y pinch-zoom}#galerie[open]{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:14px;align-items:center}#galerie img{width:100%;height:100%;object-fit:contain;min-height:0;grid-row:1}#galerie figure{display:contents}#galerie figcaption{grid-row:2;justify-self:center;font-size:15px;font-weight:500;text-align:center}#galerie button{position:absolute;top:50%;transform:translateY(-50%);background:#14201dac;width:48px;height:48px;border-radius:50%}#galerie button:first-of-type{top:var(--oben);transform:none;right:var(--rechts)}#galerie button:nth-of-type(2){left:var(--links)}#galerie button:nth-of-type(3){right:var(--rechts)}@media(min-width:960px)and (min-aspect-ratio:27/20){.schnitt #leiste{position:fixed;left:var(--links);top:50%;transform:translateY(-50%);flex-direction:column;gap:4px}.schnitt #leiste button{min-height:46px;justify-content:flex-start;padding-inline:17px}}@media(min-width:900px)and (min-height:521px){#start{align-items:flex-start;text-align:left;padding-left:max(var(--links),5vw);background:linear-gradient(105deg,#fffcf0d9,#fffcf000 38%),linear-gradient(transparent 72%,#151f1d38)}}@media(max-height:520px)and (min-aspect-ratio:3/2){#start{align-items:flex-start;text-align:left;padding-left:max(var(--links),env(safe-area-inset-left),5vw);padding-top:22px;background:linear-gradient(105deg,#fffcf0d9,#fffcf000 38%),linear-gradient(transparent 72%,#151f1d38)}}
+</style>
+</head>
+<body>
+  <canvas id="bild" aria-label="Interaktive Ansicht des Hauses" tabindex="0"></canvas>
+  <svg id="linien" aria-hidden="true"><circle r="4" style="display:none"/></svg>
+  <div id="schilder"></div>
+  <div id="schleier"></div>
+  <header id="start" hidden>
+    <div><h1>Haus am Hang</h1><p>3D-Rundgang von Paul Knutzen</p></div>
+    <div id="wahl">
+      <button id="los" class="primaer" data-icon="gehen">Rundgang starten</button>
+      <button id="tourstart" data-icon="film">Führung ansehen</button>
+      <button id="ansehen" data-icon="haus">Von außen ansehen</button>
+    </div>
+  </header>
+  <main hidden>
+    <div id="oben">
+      <button id="heim" data-icon="haus" class="glas" aria-label="Zum Anfang">Haus am Hang</button>
+      <div id="raum" class="glas" hidden></div>
+      <button id="legende" class="glas" aria-label="Alt und neu ausschalten" hidden><span>Bestand</span><span>Neubau</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div id="werkzeuge" class="glas">
+        <button id="sonne" data-icon="sonne" aria-label="Sonnenstand" title="Sonnenstand"></button>
+        <button id="mond" data-icon="abend" aria-label="Abend umschalten" title="Abend"></button>
+        <button id="info" data-icon="info" aria-label="Informationen und Anzeige"></button>
+      </div>
+    </div>
+    <div id="pad" aria-hidden="true" hidden><div></div></div>
+    <div id="hinweis" role="status" hidden></div>
+    <div id="unten">
+      <section id="tafel" class="glas" hidden>
+        <div class="kopf"><h2></h2><button id="zu" aria-label="Schließen" data-icon="zu"></button></div>
+        <div id="inhalt"></div>
+      </section>
+      <div id="messleiste" class="glas" hidden><span role="status"></span><button>Fertig</button></div>
+      <nav id="leiste" class="glas" aria-label="Ansichten"></nav>
+      <nav id="filmleiste" class="glas" aria-label="Führung" hidden>
+        <button id="pause">Pause</button>
+        <input aria-label="Fortschritt" id="fortschritt" type="range" min="0" step="0.01" value="0">
+        <button id="uebernehmen">Selbst laufen</button>
+      </nav>
+      <nav id="menue" class="glas" aria-label="Werkzeuge">
+        <button id="aussen" data-icon="haus">Außen</button>
+        <button id="gehen" data-icon="gehen">Rundgang</button>
+        <button id="tour" data-icon="film">Führung</button>
+        <button id="schnitt" data-icon="ebenen">Hineinschauen</button>
+        <button id="liste" data-icon="liste">Räume</button>
+        <button id="mehr" data-icon="mehr">Mehr</button>
+      </nav>
+    </div>
+  </main>
+  <dialog id="galerie" aria-label="Bilder">
+    <figure><img alt="" draggable="false" hidden><figcaption aria-live="polite"></figcaption></figure>
+    <button data-icon="zu" aria-label="Galerie schließen"></button>
+    <button data-icon="links" aria-label="Vorheriges Bild"></button>
+    <button data-icon="rechts" aria-label="Nächstes Bild"></button>
+  </dialog>
+  <div id="laden">
+    <div class="zeichen" data-icon="haus"></div>
+    <h1>Haus am Hang</h1>
+    <progress max="1" value="0"></progress>
+    <p role="status">Das Haus wird geladen · 0 %</p>
+  </div>
+  <script>
+    window.__haus = {info:{fps:0,dreiecke:0,drawcalls:0,fehler:[]}}
+    window.melde = (e, ort='') => {
+      const text = [ort,e?.message || String(e)].filter(Boolean).join(' · ')
+      window.__haus.info.fehler.push(text)
+      console.error(text,e)
+    }
+    addEventListener('error', e => melde(e.error || e.message,e.filename))
+    addEventListener('unhandledrejection', e => melde(e.reason))
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#1C2034"><meta name="robots" content="noindex"><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Impressum · Paul Knutzen</title><meta name="titel-de" content="Impressum · Paul Knutzen"><meta name="titel-en" content="Legal notice · Paul Knutzen">
+<link rel="preload" href="schriften/news-gross.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var h=document.documentElement,p=location.search,q=p.match(/[?&](de|en)\b/),s,z;try{s=localStorage.getItem('sprache')}catch(e){}
+var l=q?q[1]:s||'de';h.lang=l;window.RUHIG=matchMedia('(prefers-reduced-motion:reduce)').matches;
+try{z=sessionStorage.getItem('an');sessionStorage.removeItem('an')}catch(e){}window.KOMMT=RUHIG?'':z||'';if(KOMMT)h.classList.add('geflogen');
+window.sprache=function(n,merk){h.lang=n;if(merk)try{localStorage.setItem('sprache',n)}catch(e){}document.title=document.querySelector('meta[name=titel-'+n+']').content;document.querySelectorAll('[data-de]').forEach(function(e){e.setAttribute('aria-label',e.getAttribute('data-'+n))});window.dispatchEvent(new Event('sprache'))};
+/* fehlt ein Bild, bleibt die Stelle leer statt eines Rahmens mit Fragezeichen */addEventListener('error',function(e){if(e.target&&e.target.tagName=='IMG')e.target.style.visibility='hidden'},true);
+['pageswap','pagereveal'].forEach(function(n){addEventListener(n,function(e){var v=e.viewTransition,o=function(){};if(v)[v.ready,v.finished,v.updateCallbackDone].forEach(function(p){p&&p.catch(o)})})});
+addEventListener('DOMContentLoaded',function(){sprache(l,q);document.querySelectorAll('[data-sprache]').forEach(function(b){b.onclick=function(){sprache(h.lang=='de'?'en':'de',1)}})})})();
+if(KOMMT=='klein')document.documentElement.classList.add('ankunft');
+/* Lampe aus: auch hier die helle Wand */try{if(sessionStorage.getItem('licht')=='aus'){document.documentElement.classList.add('tag');document.querySelector('meta[name=theme-color]').content='#756A5B'}}catch(e){}</script><style>@font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-v20-latin-regular.woff2)}@font-face{font-family:Inter;font-weight:500;src:url(fonts/inter-v20-latin-500.woff2)}@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-v20-latin-600.woff2)}
+@font-face{font-family:News;src:url(schriften/news-gross.woff2);font-display:block}@font-face{font-family:NewsK;src:url(schriften/news-klein.woff2);font-display:block}@font-face{font-family:Hand;src:url(schriften/hand.woff2);font-display:block}
+:root{--ink:#F8EBD6;--leise:rgba(248,235,214,.8);--wand:#1C2034;--koralle:#FF8A5E}
+*{box-sizing:border-box;margin:0;padding:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;border-radius:0;cursor:pointer;text-align:inherit}a,button{-webkit-tap-highlight-color:transparent}img,canvas{display:block}i,em{font-style:normal}
+html{overflow:hidden;-webkit-text-size-adjust:100%;font-size:min(calc(100vw/151.2),calc(100vh/82));background:var(--wand)}html[lang=de] .en,html[lang=en] .de{display:none!important}
+body{font:500 1.6rem/1.4 Inter,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;overflow:clip}
+.buehne{position:relative;width:151.2rem;height:82rem;flex:none;transform-origin:0 0}
+h1,h2{font-weight:400;font-family:News,"Iowan Old Style",Georgia,serif}
+a:focus-visible,button:focus-visible{outline:.3rem solid var(--koralle);outline-offset:.4rem;border-radius:.6rem}
+.e{position:absolute;left:calc(var(--x)*.1rem);top:calc(var(--y)*.1rem);width:calc(var(--w)*.1rem);height:calc(var(--h)*.1rem)}
+.e img{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;pointer-events:none;-webkit-user-select:none;user-select:none}
+.platte{pointer-events:none;-webkit-mask-image:linear-gradient(transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(transparent,#000 7%,#000 93%,transparent)}
+.zur,.sp{position:absolute;top:3.4rem;font-size:1.55rem;color:var(--leise);z-index:6;padding:1rem .2rem;margin:-1rem -.2rem;transition:color .2s}.zur{left:7.6rem}.sp{right:7.6rem}.zur:hover,.sp:hover{color:var(--koralle)}
+h1{position:absolute;left:7.2rem;top:8.4rem;font-size:9.3rem;line-height:.9;letter-spacing:-.045em}
+.kn{display:flex;gap:1rem}.kn a{display:flex;align-items:center;justify-content:center;height:4.8rem;padding:0 2.2rem;border-radius:9rem;font-weight:600;font-size:1.6rem;white-space:nowrap;background:var(--ink);color:#241A14;transition:background .25s,color .25s,box-shadow .25s}.kn a+a{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 .15rem var(--ink)}.kn a:hover{background:var(--koralle);color:#fff;box-shadow:none}
+.pf{width:.62em;height:.62em;margin-left:.34em;display:inline-block;vertical-align:.02em;transition:transform .3s}
+#deck{position:fixed;inset:0;z-index:95;overflow:hidden;background:#17161f 50%/cover;pointer-events:none}#deck img,#deck canvas{position:absolute;max-width:none}
+/* Ankunft: Schrift kommt erst, wenn die Kamera steht */
+.txt,h1,.zur,.sp{transition:opacity .5s,color .2s}.ankunft .txt,.ankunft h1,.ankunft .zur,.ankunft .sp{opacity:0;transition:opacity .16s}
+@media(max-width:760px),(orientation:portrait),(max-height:480px){html{font-size:calc(100vw/39);overflow:visible}body{display:block;min-height:100svh;overflow-x:hidden;overflow-y:auto}.buehne{width:39rem;overflow:hidden;overflow:clip;overflow-clip-margin:0}.ankunft,.ankunft body{overflow:hidden}
+.e{left:calc(var(--hx)*.1rem);top:calc(var(--hy)*.1rem);width:calc(var(--hw)*.1rem);height:calc(var(--hh)*.1rem)}.platte{-webkit-mask:none;mask:none}
+.zur,.sp{top:1.9rem;font-size:1.45rem}.zur{left:2rem}.sp{right:2rem}h1{left:1.9rem;top:5.9rem;font-size:7.4rem}.kn a{height:4.6rem;font-size:1.55rem}}
+/* Handy quer: die Spalte steht in der Mitte, statt dass alles riesig wird */
+@media(max-height:480px) and (orientation:landscape){html{font-size:calc(56vw/39)}.buehne{margin:0 auto;overflow-x:visible;overflow-y:clip}.platte{-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* Das grosse Blatt: gleiche Masse auf der Startseite (beim Abnehmen) und auf den Rechtsseiten */
+:root{--bt:8.6rem;--bb:82rem;--bp:7.6rem}
+.bl{position:absolute;left:calc(50% - var(--bb)/2);top:var(--bt);width:var(--bb);padding:6.2rem var(--bp) 7rem;color:#2A2017;background:#EEE1CC url(bild/papier.webp) 0 0/64rem;box-shadow:0 .3rem .6rem rgba(8,6,14,.34),0 3rem 7rem rgba(8,6,14,.5)}
+.bl::before{content:"";position:absolute;inset:0;background:radial-gradient(130% 80rem at 50% -10rem,rgba(255,236,200,.5),transparent 72%),linear-gradient(90deg,rgba(96,60,30,.09),transparent 5%,transparent 95%,rgba(96,60,30,.10));pointer-events:none}
+.bl .dm{position:absolute;inset:0;background:#6E4C2E;opacity:0;pointer-events:none;mix-blend-mode:multiply}.bl .kf{position:absolute;left:50%;top:-1.7rem;width:12.4rem;height:4rem;margin-left:-6.2rem;transform:rotate(-1.6deg)}.bl .kf img{display:block;width:100%;height:100%}
+.bl .kl{position:relative;font:400 3.1rem/1 Hand,cursive;color:#B23A18;transform:rotate(-2deg);transform-origin:0 50%}
+.bl h1{position:relative;left:auto;top:auto;font:400 7.4rem/.95 News,"Iowan Old Style",Georgia,serif;letter-spacing:-.04em;margin:1rem 0 0 -.3rem;hyphens:manual}
+@media(max-width:760px),(orientation:portrait),(max-height:480px){:root{--bt:7.2rem;--bb:36.2rem;--bp:2.3rem}.bl{padding-top:4.2rem;padding-bottom:4rem}.bl .kf{width:9.2rem;height:3rem;margin-left:-4.6rem;top:-1.2rem}.bl .kl{font-size:2.4rem}.bl h1{font-size:5.2rem;margin-top:.8rem}}
+html{overflow:auto;overflow-x:hidden}body{display:block;min-height:100vh;overflow:visible}
+#wand{position:fixed;left:0;top:0;right:0;height:100vh;height:100lvh;background:#17161f url(bild/wand-laptop.webp) 50% 50%/cover;z-index:0}
+.tag{--wand:#756A5B}.tag .zur,.tag .sp{color:#FFF9EE}.tag #wand{background-image:url(bild/wand-laptop-tag.webp)}
+.zur,.sp{position:absolute}.zur{left:7.6rem}
+main{position:relative;z-index:1;min-height:100vh;padding-top:calc(var(--bt) + 1px)}.bl{position:relative;left:auto;top:auto;margin:-1px auto 9rem}
+.txt{position:relative;margin-top:3.4rem;max-width:60rem;font:400 max(1.65rem,15px)/1.62 Inter,system-ui,sans-serif;color:#2F241A}.txt h2{font:400 max(2.5rem,21px)/1.2 NewsK,Georgia,serif;letter-spacing:-.018em;color:#1E1610;margin:3.4rem 0 .9rem}.txt p+p{margin-top:1.1rem}.txt a{text-decoration:underline;text-underline-offset:.2em;overflow-wrap:anywhere}.txt a:hover,.wei a:hover{color:#B23A18}
+.nur{position:relative;margin-top:2.2rem;font:500 max(1.65rem,15px)/1.5 Inter,sans-serif;color:#7A3A1C}
+.wei{position:relative;margin-top:4.6rem;padding-top:2.4rem;border-top:.15rem dashed rgba(60,44,30,.3);font:400 max(2.5rem,21px)/1.2 NewsK,Georgia,serif;letter-spacing:-.018em}.wei svg{width:.62em;height:.62em;margin-left:.34em;vertical-align:.02em}
+.bl a:focus-visible{outline-color:#B23A18}
+.txt,.nur,.wei,.zur,.sp{transition:opacity .4s,color .2s}/* Die Ueberschrift steht schon auf dem Blatt, das die Startseite uebergibt */.ankunft .bl h1{opacity:1}.ankunft .txt,.ankunft .nur,.ankunft .wei,.ankunft .zur,.ankunft .sp{opacity:0;transition:opacity .16s}
+@media(max-width:760px),(orientation:portrait),(max-height:480px){#wand{background-image:url(bild/wand-handy.webp)}.tag #wand{background-image:url(bild/wand-handy-tag.webp)}.zur{left:2rem}.bl{margin-bottom:4rem}.txt{margin-top:2.4rem;font-size:1.52rem}.txt h2{font-size:2.15rem;margin-top:2.8rem}.wei{font-size:2.3rem}}
+@media(max-height:480px) and (orientation:landscape){.bl{width:60rem}}</style></head><body><div id="wand"></div>
+<a class="zur" href="index.html">← <span class="de">Zur Startseite</span><span class="en">Back to start</span></a><button class="sp" data-sprache data-de="Switch to English" data-en="Auf Deutsch wechseln"><span class="de">EN</span><span class="en">DE</span></button>
+<main><article class="bl"><span class="kf" aria-hidden="true"><img alt="" src="bild/klebeband.webp"></span><p class="kl"><span class="de">Kleingedrucktes</span><span class="en">The small print</span></p><h1><span class="de">Impressum</span><span class="en">Legal notice</span></h1><p class="nur en">The legal text itself is only available in German.</p>
+<div class="txt" lang="de">
+<h2>Angaben gemäß § 5 DDG</h2>
+  <p>Paul Leon Knutzen<br>
+  Beim Holzberg 2<br>
+  21337 Lüneburg<br>
+  Deutschland</p>
+
+  <h2>Kontakt</h2>
+  <p>Telefon: +49 163 1413919<br>
+  E-Mail: paulknutzen.business@gmail.com</p>
+
+  <h2>Umsatzsteuer</h2>
+  <p>Kein Ausweis von Umsatzsteuer, da Kleinunternehmer gemäß § 19 UStG.</p>
+
+  <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+  <p>Paul Leon Knutzen, Anschrift wie oben</p>
+
+  <h2>Verbraucherstreitbeilegung / Universalschlichtungsstelle</h2>
+  <p>Ich bin nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
+</div><p class="wei"><a href="datenschutz.html"><span class="de">Datenschutz</span><span class="en">Privacy policy</span><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M3 17 17 3M6 3h11v11"/></svg></a></p></article></main>
+<script>(function(){var h=document.documentElement,kam=KOMMT=='klein',ok=1;requestAnimationFrame(function(){requestAnimationFrame(function(){h.classList.remove('ankunft')})});setTimeout(function(){h.classList.remove('ankunft')},900);
+/* Zurueck an die Wand: erst die Schrift weg, dann uebernimmt die Startseite mit demselben Blatt */
+document.querySelector('.zur').addEventListener('click',function(e){if(RUHIG||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();if(!ok)return;ok=0;h.classList.add('ankunft');var y=scrollY;setTimeout(function(){if(y)scrollTo(0,0);requestAnimationFrame(function(){try{sessionStorage.setItem('an','klein');sessionStorage.setItem('blatt',location.pathname.split('/').pop())}catch(x){}if(kam)history.back();else location.href='index.html'})},170)});
+addEventListener('pageshow',function(e){if(e.persisted){ok=1;h.classList.remove('ankunft')}})})()</script></body></html>

@@ -1,0 +1,257 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#17130F"><link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Apps · Paul Knutzen</title><meta name="description" content="Provarun misst deine Sprintzeit aus dem Video, von 50 bis 800 m. Drück auf Los und stopp selbst."><link rel="canonical" href="https://knzn.dev/apps.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Paul Knutzen"><meta property="og:locale" content="de_DE"><meta property="og:title" content="Apps · Paul Knutzen"><meta property="og:description" content="Provarun misst deine Sprintzeit aus dem Video, von 50 bis 800 m. Drück auf Los und stopp selbst."><meta property="og:url" content="https://knzn.dev/apps.html"><meta property="og:image" content="https://knzn.dev/teilen/apps.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="titel-de" content="Apps · Paul Knutzen"><meta name="titel-en" content="Apps · Paul Knutzen">
+<link rel="preload" href="schriften/news-gross.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){var h=document.documentElement,p=location.search,q=p.match(/[?&](de|en)\b/),s,z;try{s=localStorage.getItem('sprache')}catch(e){}
+var l=q?q[1]:s||'de';h.lang=l;window.RUHIG=matchMedia('(prefers-reduced-motion:reduce)').matches;
+try{z=sessionStorage.getItem('an');sessionStorage.removeItem('an')}catch(e){}window.KOMMT=RUHIG?'':z||'';if(KOMMT)h.classList.add('geflogen');
+window.sprache=function(n,merk){h.lang=n;if(merk)try{localStorage.setItem('sprache',n)}catch(e){}document.title=document.querySelector('meta[name=titel-'+n+']').content;document.querySelectorAll('[data-de]').forEach(function(e){e.setAttribute('aria-label',e.getAttribute('data-'+n))});window.dispatchEvent(new Event('sprache'))};
+/* fehlt ein Bild, bleibt die Stelle leer statt eines Rahmens mit Fragezeichen */addEventListener('error',function(e){if(e.target&&e.target.tagName=='IMG')e.target.style.visibility='hidden'},true);
+['pageswap','pagereveal'].forEach(function(n){addEventListener(n,function(e){var v=e.viewTransition,o=function(){};if(v)[v.ready,v.finished,v.updateCallbackDone].forEach(function(p){p&&p.catch(o)})})});
+addEventListener('DOMContentLoaded',function(){sprache(l,q);document.querySelectorAll('[data-sprache]').forEach(function(b){b.onclick=function(){sprache(h.lang=='de'?'en':'de',1)}})})})();</script><style>@font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-v20-latin-regular.woff2)}@font-face{font-family:Inter;font-weight:500;src:url(fonts/inter-v20-latin-500.woff2)}@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-v20-latin-600.woff2)}
+@font-face{font-family:News;src:url(schriften/news-gross.woff2);font-display:block}@font-face{font-family:NewsK;src:url(schriften/news-klein.woff2);font-display:block}@font-face{font-family:Hand;src:url(schriften/hand.woff2);font-display:block}
+:root{--ink:#F8EBD6;--leise:rgba(248,235,214,.8);--wand:#1C2034;--koralle:#FF8A5E}
+*{box-sizing:border-box;margin:0;padding:0}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;border-radius:0;cursor:pointer;text-align:inherit}a,button{-webkit-tap-highlight-color:transparent}img,canvas{display:block}i,em{font-style:normal}
+html{overflow:hidden;-webkit-text-size-adjust:100%;font-size:min(calc(100vw/151.2),calc(100vh/82));background:var(--wand)}html[lang=de] .en,html[lang=en] .de{display:none!important}
+body{font:500 1.6rem/1.4 Inter,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;overflow:clip}
+.buehne{position:relative;width:151.2rem;height:82rem;flex:none;transform-origin:0 0}
+h1,h2{font-weight:400;font-family:News,"Iowan Old Style",Georgia,serif}
+a:focus-visible,button:focus-visible{outline:.3rem solid var(--koralle);outline-offset:.4rem;border-radius:.6rem}
+.e{position:absolute;left:calc(var(--x)*.1rem);top:calc(var(--y)*.1rem);width:calc(var(--w)*.1rem);height:calc(var(--h)*.1rem)}
+.e img{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none;pointer-events:none;-webkit-user-select:none;user-select:none}
+.platte{pointer-events:none;-webkit-mask-image:linear-gradient(transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(transparent,#000 7%,#000 93%,transparent)}
+.zur,.sp{position:absolute;top:3.4rem;font-size:1.55rem;color:var(--leise);z-index:6;padding:1rem .2rem;margin:-1rem -.2rem;transition:color .2s}.zur{left:7.6rem}.sp{right:7.6rem}.zur:hover,.sp:hover{color:var(--koralle)}
+h1{position:absolute;left:7.2rem;top:8.4rem;font-size:9.3rem;line-height:.9;letter-spacing:-.045em}
+.kn{display:flex;gap:1rem}.kn a{display:flex;align-items:center;justify-content:center;height:4.8rem;padding:0 2.2rem;border-radius:9rem;font-weight:600;font-size:1.6rem;white-space:nowrap;background:var(--ink);color:#241A14;transition:background .25s,color .25s,box-shadow .25s}.kn a+a{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 .15rem var(--ink)}.kn a:hover{background:var(--koralle);color:#fff;box-shadow:none}
+.pf{width:.62em;height:.62em;margin-left:.34em;display:inline-block;vertical-align:.02em;transition:transform .3s}
+#deck{position:fixed;inset:0;z-index:95;overflow:hidden;background:#17161f 50%/cover;pointer-events:none}#deck img,#deck canvas{position:absolute;max-width:none}
+/* Ankunft: Schrift kommt erst, wenn die Kamera steht */
+.txt,h1,.zur,.sp{transition:opacity .5s,color .2s}.ankunft .txt,.ankunft h1,.ankunft .zur,.ankunft .sp{opacity:0;transition:opacity .16s}
+@media(max-width:760px),(orientation:portrait),(max-height:480px){html{font-size:calc(100vw/39);overflow:visible}body{display:block;min-height:100svh;overflow-x:hidden;overflow-y:auto}.buehne{width:39rem;overflow:hidden;overflow:clip;overflow-clip-margin:0}.ankunft,.ankunft body{overflow:hidden}
+.e{left:calc(var(--hx)*.1rem);top:calc(var(--hy)*.1rem);width:calc(var(--hw)*.1rem);height:calc(var(--hh)*.1rem)}.platte{-webkit-mask:none;mask:none}
+.zur,.sp{top:1.9rem;font-size:1.45rem}.zur{left:2rem}.sp{right:2rem}h1{left:1.9rem;top:5.9rem;font-size:7.4rem}.kn a{height:4.6rem;font-size:1.55rem}}
+/* Handy quer: die Spalte steht in der Mitte, statt dass alles riesig wird */
+@media(max-height:480px) and (orientation:landscape){html{font-size:calc(56vw/39)}.buehne{margin:0 auto;overflow-x:visible;overflow-y:clip}.platte{-webkit-mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:root{--wand:#17130F}
+.platte{-webkit-mask-image:linear-gradient(transparent,#000 7%,#000 93%,transparent),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(transparent,#000 7%,#000 93%,transparent),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}
+.info{position:absolute;left:7.6rem;top:18.6rem;width:46rem;z-index:4}.satz{font:500 1.7rem/1.45 Inter;text-wrap:pretty}.info .kn{margin-top:1.8rem}.fakt{margin-top:1.5rem;font-size:1.35rem;color:var(--leise);white-space:nowrap}
+.zeit{position:absolute;right:7.6rem;top:8.8rem;width:33rem;z-index:4;transition:opacity .5s,color .2s}.zeit q{display:block;quotes:none;text-wrap:balance;font:400 2.5rem/1.2 NewsK,Georgia,serif;letter-spacing:-.015em}.zeit small{display:block;margin-top:.9rem;font:500 1.35rem/1.3 Inter;color:var(--leise)}.zeit:hover{color:var(--koralle)}
+.bahn{position:absolute;left:-2.4rem;top:11.6rem;width:148rem;height:71.44rem;z-index:2;pointer-events:none}
+.spur{position:absolute;display:block}
+.schirm{position:absolute;left:95.77rem;top:54.33rem;--w:35.00rem;width:var(--w);height:calc(var(--w)*.4055);transform-origin:0 0;transform:skewY(-7.105deg);border-radius:6.4%/14.4%;overflow:hidden;background:#0c0b0a;z-index:3}.ui{position:absolute;inset:0;width:100%;height:100%}.live{position:absolute;left:0;top:0;width:100%;height:calc(var(--w)*.4719);transform:scaleY(.8593);transform-origin:0 0;opacity:0;transition:opacity .25s;overflow:hidden}.live>img,.live>canvas{position:absolute;inset:0;width:100%;height:100%}.an .live{opacity:1}
+.zeitbild{position:absolute;left:4%;top:8%;padding:.16em .3em .2em;border-radius:.18em;background:rgba(12,10,9,.92);font:600 calc(var(--w)*.074)/1 Inter,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.02em;color:#fff;opacity:0}.fest .zeitbild{opacity:1}.blitz{position:absolute;inset:0;background:#fff;opacity:0}.fest .blitz{animation:bl .5s ease-out}@keyframes bl{from{opacity:.85}}
+/* Taster: die Kuppel ist ein eigenes Bild und laesst sich druecken, der Fuss steht im Tischbild */
+.los{z-index:5;touch-action:manipulation;-webkit-user-select:none;user-select:none;border-radius:50%}.los img{transition:transform .14s,filter .25s}.los span.lt{position:absolute;left:50%;top:54%;transform:translate(-50%,-50%);transition:transform .14s;white-space:nowrap;font:400 2.7rem/1 NewsK,Georgia,serif;letter-spacing:-.02em;color:#FFF3E2;text-shadow:0 .1rem .3rem rgba(80,10,0,.5)}
+@media(hover:hover){.los:hover img{filter:brightness(1.14)}}.los:active img,.gedrueckt .los img{transform:translateY(.55rem)}.los:active .lt,.gedrueckt .los .lt{transform:translate(-50%,calc(-50% + .55rem))}.bereit .los img{filter:saturate(.35) brightness(.62)}.rennt .los img{filter:brightness(1.25)}.danach .lt{font-size:2rem!important}
+.erg{position:absolute;left:80.00rem;top:70.33rem;width:27rem;z-index:4;pointer-events:none}.erg strong{display:block;font:400 2.5rem/1.1 NewsK,Georgia,serif;letter-spacing:-.02em}.erg strong em{color:var(--koralle)}.erg small{display:block;font:500 1.4rem/1.4 Inter;color:var(--leise);margin-top:.4rem}
+.frage{position:absolute;left:121.4rem;top:70.6rem;z-index:4}.frage b{display:block;font:400 2.9rem/1 NewsK,Georgia,serif;letter-spacing:-.02em;white-space:nowrap}.frage .kn{gap:.8rem;margin-top:1.1rem}.frage .kn a{height:4rem;padding:0 1.6rem;font-size:1.45rem}
+@media(max-width:760px),(orientation:portrait),(max-height:480px){.buehne{height:133rem}
+.info{left:2.2rem;top:14.2rem;width:34.6rem}.satz{font-size:1.58rem}.info .kn{gap:.9rem}.info .kn a{flex:1;padding:0 .8rem;font-size:1.48rem}.info .kn a+a{flex:0 1 13.4rem}.fakt{white-space:normal;font-size:1.32rem;margin-top:1.3rem}
+.bahn{left:-2.6rem;top:35.2rem;width:43.4rem;height:28.1rem}.schirm{left:4.16rem;top:81.75rem;--w:31.36rem}.los span.lt{font-size:2.2rem}.danach .lt{font-size:1.6rem!important}
+.erg{left:15.40rem;top:65.80rem;width:21rem}.erg strong{font-size:2.3rem}.erg small{font-size:1.36rem}
+.zeit{left:2.2rem;right:auto;top:106rem;width:34rem}.zeit q{font-size:2.3rem}.frage{left:2.2rem;top:119rem}.frage b{font-size:2.8rem}.frage .kn a{height:4.6rem;padding:0 2.2rem;font-size:1.55rem}}
+</style></head><body><script>/* Das letzte Flugbild liegt ueber der neuen Seite, bis sie bereit ist. Deck.q: Ecken des Ziels in Punkten des Fensters */
+window.Deck=(function(){var E={"beides-handy":{"f":"#291711","b":[2040,1060],"q":[-0.08342,1.01655,-0.08347,-0.01658,1.08366,-0.01675,1.08362,1.01672],"m":"data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoeABAAPu1iqU2ppaOiMAgBMB2JQBYedQEzwKrzlrS0x5OkrgAA/sJmHlJiBJXdCKefkjR8JYHuweuAZGU/zy2MsJ+ytKb9kpfcN7Rwclg/uD5Xtz1NXInIze2BgXLDWtLVVUWgM+m0yao3VTQkHu59QXV/I44SPIWTK8/thM+GxAXwAAA="},"beides-handy-handy":{"f":"#2b1a16","b":[470,960],"q":[-0.03641,-0.07085,1.03652,-0.07096,1.0364,1.07084,-0.03629,1.07072],"m":"data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACQAwCdASoPAB4APu1iqU2ppaOiMAgBMB2JYgC7ACFrvxrBjVAAAP7pCBU9dI7KOx1FU/Lo3iHYj8X2gVfIrSihctaFjniwe0QF8b1VaH19MreZiToYw+Z1pCWh4t+q4XLfpevCFXpF/u6CtpZngum7mQLGpzXQ6F/XeC2kysYDQyzOT1tkhPuqKb7kbmXIgAA="}},h=document.documentElement,A={},mq='(max-width:760px),(orientation:portrait),(max-height:480px)',hd=matchMedia(mq).matches;
+A.mass=function(z){var n=(hd?'beides-handy-':'beides-')+z,e=E[n];if(!e)return null;var B=innerWidth,H=innerHeight,f=hd?(H<=480&&B>H?.56:1)*B/390:Math.min(B/1512,H/820),b=e.b[0]*f,c=e.b[1]*f,s=Math.max(1,B/b,H/c);b*=s;c*=s;var x=(B-b)/2,y=(H-c)/2;return{n:n,e:e,b:b,c:c,x:x,y:y,q:e.q.map(function(v,i){return i%2?y+v*c:x+v*b})}};
+A.schnee=function(x,b,c,a){var f=.72;var i=A.schnee.i;if(!i){i=A.schnee.i=document.createElement('canvas');i.width=256;i.height=192;i.d=i.getContext('2d').createImageData(256,192);for(var j=3;j<i.d.data.length;j+=4)i.d.data[j]=255}var y=i.getContext('2d'),p=i.d.data;for(var k=0;k<p.length;k+=4){var v=Math.random();v=v*v*178+13;p[k]=v*.94;p[k+1]=v*.96;p[k+2]=v*1.05}y.putImageData(i.d,0,0);x.globalAlpha=a;x.drawImage(i,Math.random()*18,Math.random()*12,238*f,178*f,0,0,b,c);x.globalAlpha=1};
+A.leg=function(z,durch,treib){var m=A.mass(z);if(!m)return null;var D=document.createElement('div'),d=document.createElement('div');D.id='deck';d.style.cssText='position:absolute;inset:0';if(hd){/* bis hinter die Leisten von iOS */D.style.cssText='position:absolute;bottom:auto;top:'+(scrollY-70)+'px;height:'+(innerHeight+210)+'px';d.style.cssText='position:absolute;left:0;right:0;top:70px;height:'+innerHeight+'px'}D.appendChild(d);if(durch)D.style.opacity=0;if(z=='tv'){var c=document.createElement('canvas');c.width=448;c.height=252;c.style.cssText=hd?'left:0;top:-70px;width:100%;height:calc(100% + 210px)':'left:0;top:0;width:100%;height:100%';d.appendChild(c);var x=c.getContext('2d');(function w(){if(!D.isConnected&&w.n)return;w.n=1;A.schnee(x,448,252,1);setTimeout(function(){requestAnimationFrame(w)},34)})()}
+else{d.style.backgroundImage='url('+m.e.m+')';d.style.backgroundSize=m.b+'px '+m.c+'px';d.style.backgroundPosition=m.x+'px '+m.y+'px';var i=new Image;i.decoding='sync';i.src='flug/'+m.n+'-'+(m.e.ende?'ende':'31')+'.webp';i.alt='';i.style.cssText='left:'+m.x+'px;top:'+m.y+'px;width:'+m.b+'px;height:'+m.c+'px';d.appendChild(i);A.bild=i;if(z=='handy'&&!hd){var o=new Image,q=m.q,X=[q[0],q[2],q[4],q[6]],Y=[q[1],q[3],q[5],q[7]],l=Math.min.apply(0,X),t=Math.min.apply(0,Y);o.decoding='sync';o.alt='';o.src='apps/app-quer'+(h.lang=='en'?'-en':'')+'.webp';o.style.cssText='left:'+l+'px;top:'+t+'px;width:'+(Math.max.apply(0,X)-l)+'px;height:'+(Math.max.apply(0,Y)-t)+'px';d.appendChild(o)}}
+document.body.appendChild(D);if(hd){/* stellt der Browser die Rollhoehe erst jetzt her, geht das Bild mit */var mit=A.mit=function(){if(D.isConnected)D.style.top=(scrollY-70)+'px';else removeEventListener('scroll',mit)};addEventListener('scroll',mit,{passive:true})}A.d=D;A.q=m.q;A.w=null;/* langsam weitertreiben, solange die Seite laedt: so steht das Bild nie still */if(treib&&z!='tv'&&d.animate)A.w=d.animate([{transform:'scale(1)'},{transform:'scale(1.045)'}],{duration:1800,easing:'cubic-bezier(.15,.35,.4,1)',fill:'forwards'});A.i2=d;return m};
+/* Ecken des Ziels, wie sie gerade liegen. Haelt das Treiben an */
+A.jetzt=function(){var s=1;if(A.w){A.w.pause();var k=getComputedStyle(A.i2).transform.match(/matrix\(([^,]+)/);s=k?+k[1]:1}return A.q.map(function(v,i){var c=(i%2?innerHeight:innerWidth)/2;return c+(v-c)*s})};
+A.weg=function(ms){var d=A.d;if(!d)return;A.d=null;if(!d.animate||!ms){d.remove();return}d.animate([{opacity:1},{opacity:0}],{duration:ms,easing:'ease-in-out',fill:'forwards'}).onfinish=function(){d.remove()}};
+A.her=function(z,ms,ende){var v=document.createElement('style');v.textContent='@view-transition{navigation:none}';document.head.appendChild(v);A.v=v;A.leg(z,1);var d=A.d;if(!d)return ende();var los=function(){d.animate([{opacity:0},{opacity:1}],{duration:ms,fill:'forwards'}).onfinish=ende};A.bild&&A.bild.decode&&z!='tv'?A.bild.decode().then(los,los):los()};
+/* Links zur Startseite: erst die Fahrt zurueck, dann derselbe Flug rueckwaerts. Kam man per Flug, reicht ein Schritt zurueck im Verlauf */
+A.heim=function(z,raus,ms){var kam=KOMMT==z,ok=1;document.querySelectorAll('a[href="index.html"]').forEach(function(a){a.addEventListener('click',function(e){if(RUHIG||e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();if(!ok)return;ok=0;raus(function(){A.her(z,ms||(z=='tv'?90:200),function(){try{sessionStorage.setItem('an',z)}catch(x){}if(kam)history.back();else location.href='index.html'})})})});
+addEventListener('pageshow',function(e){if(e.persisted){ok=1;if(A.d){A.d.remove();A.d=null}if(A.v){A.v.remove();A.v=null}A.wieder&&A.wieder()}})};
+/* Safari malt eine Seite mit viel Text schon, bevor dieses Bild geladen ist: ein, zwei dunkle Augenblicke. Solange der Koerper unsichtbar ist, laesst der Browser das letzte Bild der alten Seite stehen.
+   Nur bis "geladen" warten, nicht bis "entpackt": beim load der Seite malt Safari auf jeden Fall, und decoding=sync entpackt dann gleich mit */
+if(KOMMT){var m=A.leg(KOMMT,0,!h.classList.contains('laedt')),L=m?[].slice.call(A.d.querySelectorAll('img')).filter(function(i){return!(i.complete&&i.naturalWidth)}):[],n=L.length;if(n){var K=document.body.style,frei=function(){K.visibility=K.backgroundColor=''};K.visibility='hidden';K.backgroundColor=m.e.f;L.forEach(function(i){i.onload=i.onerror=function(){--n||frei()}});setTimeout(frei,900)}}
+return A})();</script><div class="buehne"><div class="e platte" style="--x:-264;--y:-120;--w:2040;--h:1060;--hx:-40;--hy:-40;--hw:470;--hh:1530"><picture><source media="(max-width:760px),(orientation:portrait),(max-height:480px)" srcset="apps/tisch-handy.webp"><img src="apps/tisch-laptop.webp" alt=""></picture></div>
+<a class="zur" href="index.html">← <span class="de">Zur Startseite</span><span class="en">Back to start</span></a><button class="sp" data-sprache data-de="Switch to English" data-en="Auf Deutsch wechseln"><span class="de">EN</span><span class="en">DE</span></button>
+<h1>Apps</h1>
+<section class="info txt"><p class="satz"><span class="de">Provarun misst deine Sprintzeit aus dem Video, von 50&nbsp;bis&nbsp;800&nbsp;m. iPhone an die Ziellinie, loslaufen, danach Bild für Bild den Zielmoment wählen.</span><span class="en">Provarun times your sprint from video, from 50&nbsp;to&nbsp;800&nbsp;m. iPhone at the line, run, then go frame by frame and pick your finish.</span></p>
+<div class="kn"><a href="https://apps.apple.com/de/app/provarun/id6811649822" data-hde="https://apps.apple.com/de/app/provarun/id6811649822" data-hen="https://apps.apple.com/app/id6811649822" target="_blank" rel="noopener"><span class="de">Im App Store laden</span><span class="en">Get it on the App Store</span></a><a href="https://provarun.com/" data-hde="https://provarun.com/" data-hen="https://provarun.com/en/" target="_blank" rel="noopener">provarun.com</a></div>
+<p class="fakt"><span class="de">Messen ist kostenlos. Videos bleiben auf dem iPhone.</span><span class="en">Timing is free. Videos stay on your iPhone.</span></p></section>
+<a class="zeit txt" href="archiv.html#zeit" target="_blank" rel="noopener"><q><span class="de">„So eine App gab es noch nicht, also habe ich eine gebaut.“</span><span class="en">“An app like this didn’t exist, so I built one.”</span></q><small><span class="de">Ich, in DIE ZEIT, Nr. 50</span><span class="en">Me, in DIE ZEIT, issue 50</span></small></a>
+<div class="bahn"><canvas class="spur" role="img" aria-label="Rushie"></canvas></div>
+<div class="schirm"><img class="ui de" src="apps/app-quer.webp" alt="Provarun, Auswertung im Querformat"><img class="ui en" src="apps/app-quer-en.webp" alt="Provarun, landscape analysis"><div class="live"><img src="apps/blick-nacht.webp" alt=""><canvas class="film"></canvas><span class="zeitbild"></span><span class="blitz"></span></div></div>
+<button class="e los" style="--x:644.82;--y:658.24;--w:142.35;--h:141.76;--hx:28.85;--hy:626.92;--hw:106.15;--hh:106.15"><picture><source media="(max-width:760px),(orientation:portrait),(max-height:480px)" srcset="apps/kuppel-handy.webp"><img src="apps/kuppel-laptop.webp" alt=""></picture><span class="lt"><span class="de">Los!</span><span class="en">Go!</span></span></button><div class="erg txt" aria-live="polite"></div>
+<div class="frage txt"><b><span class="de">Und deine App?</span><span class="en">And your app?</span></b><div class="kn"><a href="https://wa.me/491631413919" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:paulknutzen.business@gmail.com"><span class="de">E-Mail</span><span class="en">Email</span></a></div></div>
+</div>
+<script>/* Rushie, live gezeichnet. Einheit: Bildpunkte der App-Pose "maskottchen-lauf" (stehend rund 685 hoch).
+   Ursprung ist der Punkt am Boden unter der Brust, x zeigt nach vorn, y nach unten. Jede Pose ist nur eine Liste von Zahlen,
+   deshalb laesst sich jede in jede andere ueberblenden, ohne Bildwechsel. */
+var Rushie=(function(){
+var FARBE='#DE652C',HINTEN='#C2521F',CREME='#F1E6D1',DUNKEL='#17100C',LINIE='#8E3B16',PI=Math.PI,sin=Math.sin,cos=Math.cos,min=Math.min,max=Math.max,exp=Math.exp,hyp=Math.hypot;
+function mix(a,b,q){return a+(b-a)*q}
+function eng(x){return x<0?0:x>1?1:x}
+function glatt(a,b,x){x=eng((x-a)/(b-a));return x*x*(3-2*x)}
+function blend(A,B,q){if(q<=0)return A;if(q>=1)return B;var P={},k;for(k in A)P[k]=mix(A[k],B[k],q);return P}
+/* Schlauch: Kreise und Trapeze entlang einer Kurve, ein einziger Pfad ohne Naht */
+function schlauch(g,ax,ay,cx,cy,bx,by,r0,r1,r2,plus,ab){var n=14,x0,y0,q0,i,t,u,x,y,r,dx,dy,d;ab=ab||0;for(i=0;i<=n;i++){t=i/n;u=1-t;x=u*u*ax+2*u*t*cx+t*t*bx;y=u*u*ay+2*u*t*cy+t*t*by;r=u*u*r0+2*u*t*r1+t*t*r2+plus*(ab?glatt(ab,ab+.42,t):1);if(t<ab){x0=x;y0=y;q0=r;continue}g.moveTo(x+r,y);g.arc(x,y,r,0,2*PI);if(i&&x0!==undefined&&t-1/n>=ab-1e-6){dx=x-x0;dy=y-y0;d=hyp(dx,dy)||1;dx/=d;dy/=d;g.moveTo(x0-dy*q0,y0+dx*q0);g.lineTo(x0+dy*q0,y0-dx*q0);g.lineTo(x+dy*r,y-dx*r);g.lineTo(x-dy*r,y+dx*r);g.closePath()}x0=x;y0=y;q0=r}}
+/* Kontrollpunkt seitlich der Verbindung: h>0 Ellbogen nach hinten, h<0 Knie nach vorn */
+function knick(ax,ay,bx,by,h){var dx=bx-ax,dy=by-ay,d=hyp(dx,dy)||1;return[(ax+bx)/2-dy/d*h,(ay+by)/2+dx/d*h]}
+function fuss(g,x,y,w,r,plus){var c=cos(w),s=sin(w),k=r*.95,tx=x+c*k-s*r*.14,ty=y+s*k+c*r*.14,q=r*.86+plus;r+=plus;g.moveTo(x+r,y);g.arc(x,y,r,0,2*PI);g.moveTo(tx+q,ty);g.arc(tx,ty,q,0,2*PI);var dx=tx-x,dy=ty-y,d=hyp(dx,dy);dx/=d;dy/=d;g.moveTo(x-dy*r,y+dx*r);g.lineTo(x+dy*r,y-dx*r);g.lineTo(tx+dy*q,ty-dx*q);g.lineTo(tx-dy*q,ty+dx*q);g.closePath()}
+/* Koerper: Kopfkreis und Hueftkreis mit gemeinsamer Aussenlinie, taille zieht die Verbindung nach innen */
+function rumpf(g,P){var dx=P.hx-P.kx,dy=P.hy-P.ky,d=hyp(dx,dy),a=228,b=P.hr;g.beginPath();if(d<=a-b+1){g.arc(P.kx,P.ky,a,0,2*PI);return}var w=Math.atan2(dy,dx),q=Math.acos((a-b)/d),p=function(x,y,r,t){return[x+r*cos(t),y+r*sin(t)]},A=p(P.kx,P.ky,a,w+q),B=p(P.hx,P.hy,b,w+q),C=p(P.hx,P.hy,b,w-q),D=p(P.kx,P.ky,a,w-q),z=function(U,V,t,s){return[(U[0]+V[0])/2+sin(w)*t*s,(U[1]+V[1])/2-cos(w)*t*s]},M;
+g.arc(P.kx,P.ky,a,w+q,w-q+2*PI);M=z(D,C,-(P.rueck||0),1);/* Ruecken oder Bauch, je nach Neigung */g.quadraticCurveTo(M[0],M[1],C[0],C[1]);g.arc(P.hx,P.hy,b,w-q,w+q);M=z(B,A,-(P.bauch||0),-1);g.quadraticCurveTo(M[0],M[1],A[0],A[1]);g.closePath()}
+function auge(g,P,x,y,rx,ry,w,lw,px,py,prx,pry,pw){g.save();g.translate(x,y);g.beginPath();g.ellipse(0,0,rx,ry,w,0,2*PI);g.clip();var h=-ry*.76+P.lid*ry*1.9;g.beginPath();g.save();g.translate(0,h);g.rotate(lw);g.rect(-300,0,600,600);g.restore();g.clip();g.fillStyle=CREME;g.fillRect(-300,-300,600,600);g.fillStyle=DUNKEL;g.beginPath();g.ellipse(px+P.px,py+P.py,prx,pry,pw,0,2*PI);g.fill();g.restore()}
+function gesicht(g,P){if(P.froh>.5){g.strokeStyle=CREME;g.lineCap='round';g.lineWidth=34;[[-70,96,74],[112,84,70]].forEach(function(e){g.beginPath();g.ellipse(e[0]+P.gx,e[1]+34+P.gy,e[2],e[2]*.92,0,PI*1.03,PI*1.97);g.stroke()});return}
+auge(g,P,-63+P.gx*.8,132+P.gy,93,119,.33,P.wut*.245,60,-30,41,61,.12);auge(g,P,120+P.gx,107+P.gy,73,109,.3,-P.wut*.385,48,-34,37,68,.1)}
+function band(g,P){g.fillStyle=CREME;g.beginPath();g.moveTo(-262,-72);g.quadraticCurveTo(16,-240,250,-112);g.lineTo(262,-40);g.quadraticCurveTo(4,-152,-300,-10);g.closePath();g.fill()}
+/* Zipfel: Laufrichtung des Winds plus eine Welle, die nach aussen groesser wird */
+function zipfel(g,x,y,w,L,welle,ph,bogen){var n=24,X=x,Y=y,i,u,r,a,dl=L/n,x0,y0,q0;for(i=0;i<=n;i++){u=i/n;r=u<.7?11+17*sin(PI/2*u/.7):28-13*(1-cos(PI/2*(u-.7)/.3));g.moveTo(X+r,Y);g.arc(X,Y,r,0,2*PI);if(i){var dx=X-x0,dy=Y-y0,d=hyp(dx,dy)||1;dx/=d;dy/=d;g.moveTo(x0-dy*q0,y0+dx*q0);g.lineTo(x0+dy*q0,y0-dx*q0);g.lineTo(X+dy*r,Y-dx*r);g.lineTo(X-dy*r,Y+dx*r);g.closePath()}x0=X;y0=Y;q0=r;a=w+bogen*(u-.25)+welle*sin(ph-u*4.2)*(.25+u);X+=cos(a)*dl;Y+=sin(a)*dl}}
+function kopfzu(P,x,y){var c=cos(P.kw),s=sin(P.kw);return[P.kx+x*c-y*s,P.ky+x*s+y*c]}
+/* P zeichnen */
+function male(g,Q,steig){var P=Q;if(steig){P={};for(var n in Q)P[n]=Q[n];var bo=function(x){return-x*steig},m=bo(P.hx);P.ky+=m;P.hy+=m;P.fny+=bo(P.fnx);P.ffy+=bo(P.ffx);P.any+=mix(m,bo(P.anx),P.steh||0);P.afy+=mix(m,bo(P.afx),P.steh||0)}
+g.save();if(P.hoch)g.translate(0,-P.hoch);var W=P.sx,H=P.sy,qx=P.hx,qy=steig?-P.hx*steig:0;/* Stauchen um den Boden unter der Huefte */
+function S(p){return[qx+(p[0]-qx)*W,qy+(p[1]-qy)*H]}
+var sn=S(kopfzu(P,P.snx,P.sny)),sf=S(kopfzu(P,P.sfx,P.sfy)),hn=S([P.hx+P.jnx,P.hy+P.jny]),hf=S([P.hx+P.jfx,P.hy+P.jfy]),k;
+function bein(h,x,y,w,b,plus,ab,f){k=knick(h[0],h[1],x,y,-b);g.beginPath();schlauch(g,h[0],h[1],k[0],k[1],x,y,P.br,P.br*.92,54,plus,ab);fuss(g,x,y,w,58,plus);g.fillStyle=f;g.fill()}
+function arm(s,x,y,b,plus,ab,f){k=knick(s[0],s[1],x,y,b);g.beginPath();schlauch(g,s[0],s[1],k[0],k[1],x,y,62,50,54,plus,ab);g.fillStyle=f;g.fill()}
+arm(sf,P.afx,P.afy,P.eaf,0,0,HINTEN);bein(hf,P.ffx,P.ffy,P.ffw,P.knf,0,0,HINTEN);
+g.save();g.translate(qx,qy);g.scale(W,H);g.translate(-qx,-qy);var kn=kopfzu(P,-243,-78);rumpf(g,P);g.fillStyle=FARBE;g.fill();g.restore();
+/* vordere Glieder: innen eine feine Linie, aussen nichts. Das Gesicht liegt ueber dem Oberschenkel */
+function innen(f){g.save();g.save();g.translate(qx,qy);g.scale(W,H);g.translate(-qx,-qy);rumpf(g,P);g.restore();g.clip();f();g.restore()}
+var la=12*glatt(.75,1,P.linie)*(1-glatt(-120,-30,min(hyp(P.anx-P.kx,P.any-P.ky)-228,hyp(P.anx-P.hx,P.any-P.hy)-P.hr)));
+if(P.schenkel>.05)innen(function(){bein(hn,P.fnx,P.fny,P.fnw,P.knn,12*P.schenkel,.02,LINIE)});bein(hn,P.fnx,P.fny,P.fnw,P.knn,0,0,FARBE);
+if(la>.5)innen(function(){arm(sn,P.anx,P.any,P.ean,la,.3,LINIE)});arm(sn,P.anx,P.any,P.ean,0,0,FARBE);
+g.save();g.translate(qx,qy);g.scale(W,H);g.translate(-qx,-qy);rumpf(g,P);g.save();g.clip();g.translate(P.kx,P.ky);g.rotate(P.kw);g.save();g.beginPath();g.arc(0,0,247,0,2*PI);g.clip();band(g,P);g.restore();gesicht(g,P);g.restore();
+g.fillStyle=CREME;g.beginPath();zipfel(g,kn[0]-14,kn[1]-14,P.zw+P.kw+.3,186,P.zf,P.zp+.9,P.zb);zipfel(g,kn[0]-18,kn[1]+12,P.zw+P.kw-.16,172,P.zf,P.zp,P.zb*.8);g.fill();g.beginPath();g.ellipse(kn[0],kn[1],35,42,.2+P.kw,0,2*PI);g.fill();g.restore();g.restore()}
+/* Kurve durch Stuetzpunkte [p,wert], Steigung am Rand vorgegeben */
+function kurve(K,p,m0,m1){var n=K.length-1,i=0,T=function(j){if(!j)return m0;if(j==n)return m1;var a=(K[j][1]-K[j-1][1])/(K[j][0]-K[j-1][0]),b=(K[j+1][1]-K[j][1])/(K[j+1][0]-K[j][0]),h=K[j][0]-K[j-1][0],k=K[j+1][0]-K[j][0];return(a*k+b*h)/(h+k)};while(i<n-1&&p>K[i+1][0])i++;var h=K[i+1][0]-K[i][0],u=(p-K[i][0])/h,v=u*u,w=v*u;return(2*w-3*v+1)*K[i][1]+(w-2*v+u)*h*T(i)+(3*v-2*w)*K[i+1][1]+(w-v)*h*T(i+1)}
+var STAND=.33;/* Anteil des Schrittzyklus, in dem ein Fuss am Boden steht */
+/* Laufpose. o: phi Zyklus (vorderes Bein setzt bei ganzen Zahlen auf), s Meter, kpm Einheiten je Meter, bei(phi) Meter zu phi, tief 0..1 Vorlage */
+function lauf(o){var phi=o.phi,w=o.tief||0,A=mix(33,18,w),z=2*PI,arm=o.block&&phi<.885?1:(1+cos(z*(phi-.885)))/2,bob=cos(2*z*(phi-.165)),dreh=cos(z*(phi-.885)),P={};
+P.kx=-228;P.ky=mix(-488,-404,w)+A*cos(2*z*(phi-.18));P.kw=mix(.0,.17,w)+.03*bob;P.hx=mix(-392,-470,w);P.hy=mix(-300,-300,w)+A*.9*cos(2*z*(phi-.155));P.hr=mix(150,140,w);P.rueck=0;P.bauch=0;P.sx=1+.038*bob;P.sy=1-.05*bob;
+P.jnx=36+54*dreh;P.jfx=36-54*dreh;P.jny=P.jfy=60;P.br=76;
+function fuss(aus){var n=Math.floor(phi-aus),p=phi-aus-n,R=function(k){return mix(-262,-372,o.tiefBei?o.tiefBei(k):w)},sc=o.bei(n+aus),x,y,a,c,s,roll=.95;
+var bei=function(p,sj){var x=R(n+aus)-(sj-sc)*o.kpm,a=roll*Math.pow(eng((p-STAND*.42)/(STAND*.58)),1.6);/* der Fuss rollt um die Zehe */c=cos(a);s=sin(a);return[x+55-(55*c-8*s),-58+8-(55*s+8*c),a,mix(90,14,glatt(.5,1,p/STAND))+50*sin(PI*eng(p/STAND*1.15))]};
+var bl=o.block&&n+aus<(aus?1.4:.9),ab=bl?(aus?o.ab[1]:o.ab[0]):n+aus+STAND,vb=bl?(aus?o.ab[2]:o.ab[3]):0;/* erste Bodenzeit: im Startblock */
+if(bl)bei=function(p,sj){var g=glatt(vb,ab,phi),a=mix(aus?.8:.86,aus?1.12:1.02,g),b=aus?-262:-478,h=aus?-146:-70,A0=aus?.8:.86;c=cos(a);s=sin(a);return[b+55*cos(A0)-8*sin(A0)-(55*c-8*s)-sj*o.kpm,h+55*sin(A0)+8*cos(A0)-(55*s+8*c),a,mix(aus?120:92,aus?10:40,g)]};
+if(bl?phi<ab:p<STAND)return bei(p,o.s);if(bl){p=mix(STAND,1,(phi-ab)/((aus?1.5:1)-ab))}
+var nz=bl?(aus?1.5:1):n+aus+1,st=o.bei(ab),q=bl?bei(0,st):bei(STAND,st),sn=o.bei(nz),rn=R(nz),e=.002,m0=-(st-o.bei(ab-e))/e*o.kpm,m1=-(o.bei(nz+e)-sn)/e*o.kpm,x0=q[0],H=P.hx;
+x=kurve([[STAND,x0],[.41,x0-112],[.50,x0-62],[.62,mix(x0,H,.72)],[.74,H+92],[.84,H+158],[.93,rn+66],[1,rn]],p,m0*.7,m1*.7);
+y=kurve([[STAND,q[1]],[.41,-140],[.50,-196],[.62,-232],[.74,-206],[.84,-158],[.93,-100],[1,-58]],p,-560,460);
+a=kurve([[STAND,q[2]],[.41,Math.max(1.2,q[2]+.1)],[.50,1.5],[.62,1.5],[.74,.95],[.84,.5],[.93,.05],[1,0]],p,3.5,0);
+c=kurve([[STAND,14],[.41,4],[.50,96],[.62,235],[.74,275],[.84,240],[.93,140],[1,90]],p,-160,-500);return[x,y,a,c]}
+var N=fuss(0),F=fuss(.5);P.fnx=N[0];P.fny=N[1];P.fnw=N[2];P.knn=N[3];P.ffx=F[0];P.ffy=F[1];P.ffw=F[2];P.knf=F[3];
+/* Arme gegengleich zu den Beinen, immer angewinkelt */
+var h=(P.ky+488)*.7,b=sin(PI*arm);
+P.snx=mix(-40,-250,arm);P.sny=mix(226,97,arm);P.anx=mix(26,-679,arm);P.any=mix(-300,-350,arm)+128*b+h;P.ean=mix(150,92,arm)+40*b;
+P.sfx=mix(-110,92,arm);P.sfy=mix(105,147,arm);P.afx=mix(-622,60,arm);P.afy=mix(-345,-350,arm)+110*b+h;P.eaf=mix(80,110,arm)+50*b;
+P.lid=0;P.wut=1;P.px=2*dreh;P.py=6*cos(2*z*(phi-.24));P.gx=5*dreh;P.gy=0;P.steh=0;P.linie=0;P.schenkel=0;P.hoch=0;P.froh=0;P.zw=-2.93+.16*sin(2*z*(phi-.32));P.zf=.42;P.zp=phi*z*2.5;P.zb=-.75;return P}
+
+/* ---------- feste Posen (Zahlen abgelesen an den App-Bildern und am Startblock) ---------- */
+var BASIS={kx:-228,ky:-457,kw:0,hx:-250,hy:-300,hr:200,rueck:0,bauch:0,sx:1,sy:1,jnx:-70,jny:90,jfx:70,jfy:90,br:78,fnx:-330,fny:-58,fnw:0,knn:30,ffx:-150,ffy:-60,ffw:0,knf:30,snx:-190,sny:130,anx:-470,any:-150,ean:20,sfx:190,sfy:130,afx:-5,afy:-150,eaf:-20,lid:0,wut:1,px:0,py:0,gx:0,gy:0,steh:0,linie:0,schenkel:0,hoch:0,froh:0,zw:-2.6,zf:.06,zp:0,zb:-.9};
+function pose(o){var P={},k;for(k in BASIS)P[k]=k in o?o[k]:BASIS[k];return P}
+var PLATZ=pose({kx:-228,ky:-318,kw:.05,hx:-476,hy:-222,hr:132,rueck:-16,jnx:-6,jny:44,jfx:60,jfy:20,fnx:-478,fny:-70,fnw:.78,knn:96,ffx:-262,ffy:-146,ffw:.72,knf:150,snx:150,sny:120,anx:-66,any:-22,ean:10,sfx:10,sfy:130,afx:-196,afy:-96,eaf:10,gx:20,gy:-52,steh:1,schenkel:1,zw:-2.95,zf:.05}),
+FERTIG=pose({kx:-212,ky:-338,kw:.12,hx:-458,hy:-352,hr:138,rueck:-10,jnx:-22,jny:40,jfx:50,jfy:40,fnx:-478,fny:-70,fnw:.86,knn:92,ffx:-262,ffy:-146,ffw:.8,knf:120,snx:146,sny:130,anx:-66,any:-22,ean:6,sfx:10,sfy:130,afx:-196,afy:-96,eaf:6,gx:24,gy:-58,steh:1,schenkel:.6,zw:-2.75,zf:.05}),
+BREMSE=pose({kx:-345,ky:-418,kw:-.2,hx:-330,hy:-262,hr:176,jnx:40,jny:40,jfx:70,jfy:40,fnx:-108,fny:-66,fnw:-.42,knn:92,ffx:-196,ffy:-62,ffw:-.34,knf:96,snx:-150,sny:120,anx:-655,any:-470,ean:-70,sfx:170,sfy:130,afx:52,afy:-476,eaf:70,lid:-.16,wut:.35,px:6,zw:-1.5,zf:.3}),
+ATEM=pose({kx:-228,ky:-424,kw:.1,hx:-450,hy:-262,hr:138,rueck:-14,jnx:-24,jny:50,jfx:150,jfy:40,fnx:-480,fny:-58,knn:46,ffx:-176,ffy:-62,knf:46,snx:-170,sny:150,anx:-408,any:-176,ean:44,sfx:50,sfy:190,afx:-134,afy:-176,eaf:44,linie:1,lid:.38,wut:.1,px:-46,py:82,zw:2.5,zf:.05}),
+STEH=pose({}),
+SAUER=pose({kx:-250,ky:-440,kw:0,hx:-262,hy:-292,hr:204,fnx:-352,ffx:-158,anx:-505,any:-150,ean:24,afx:-6,afy:-150,eaf:-24,lid:.1,wut:-1.7,px:-34,py:70,gx:-34,zw:1.95,zf:.03}),
+JUBEL=pose({kx:-262,ky:-452,hx:-262,hy:-300,hr:192,jnx:-86,jny:80,jfx:86,jfy:80,fnx:-452,fny:-66,fnw:2.5,knn:-30,ffx:-74,ffy:-66,ffw:.6,knf:30,snx:-150,sny:120,anx:-560,any:-520,ean:-40,sfx:150,sfy:120,afx:40,afy:-532,eaf:40,froh:1,gx:-20,zw:-2.7,zf:.3}),
+HOCKE=pose({kx:-262,ky:-372,hx:-262,hy:-236,hr:212,sx:1.05,sy:.94,fnx:-360,ffx:-164,knn:-60,knf:60,anx:-520,any:-130,ean:40,afx:0,afy:-130,eaf:-40,froh:1,gx:-20,zw:2.6});
+
+/* ---------- Ablauf auf einer Bahn: D Meter, kpm Einheiten je Meter, phiD Phase auf der Ziellinie ---------- */
+function ablauf(D,kpm,phiD){var S1=1.36,K=1.35,LA=2,L=(D-S1)/(phiD-1-K*(exp(-S1/LA)-exp(-D/LA))),S=function(s){return s/L-K*exp(-s/LA)},c=1-S(S1),tief=function(s){return 1-glatt(.2,5.4,s)},phi=function(s){return S(s)+c},bei=function(f){var a=-4,b=D+9,i,m;for(i=0;i<34;i++){m=(a+b)/2;if(phi(m)<f)a=m;else b=m}return(a+b)/2};
+/* Pose zur Strecke s, t Sekunden seit dem Start, u Sekunden seit der Ziellinie (vorher negativ) */
+function bild(s,t,u){var f=phi(s),w=tief(s),P,q;
+if(u<.3||u===undefined){P=lauf({phi:f,s:s,kpm:kpm,bei:bei,tief:w,tiefBei:function(k){return tief(bei(k))},block:1,ab:[phi(.09),phi(1.06),phi(.3),phi(0)]});
+if(t<.34){/* Abdruck: aus der Fertig-Stellung herausschnellen, Koerper vor, Arme auseinander */q=glatt(0,.17,t);var X=-s*kpm,A={},k;for(k in FERTIG)A[k]=FERTIG[k];['kx','hx'].forEach(function(n){A[n]+=X});['anx','afx'].forEach(function(n){A[n]+=X});var h=glatt(-.01,.12,t),B=blend(A,P,q);['anx','any','ean','snx','sny','afx','afy','eaf','sfx','sfy'].forEach(function(n){B[n]=mix(A[n],P[n],h)});['fnx','fny','fnw','knn','ffx','ffy','ffw','knf'].forEach(function(n){B[n]=P[n]});P=B}
+q=165*glatt(-.02,.17,t)*(1-glatt(.26,.85,t));P.sx+=.0005*q;P.sy-=.0004*q;/* der Koerper schiesst vor, die Strecke holt auf */if(q>0){P.kx+=q;P.hx+=q*.8;P.anx+=q;P.afx+=q}
+if(u>-.16){/* Brust raus auf der Linie */q=glatt(-.16,-.01,u)*(1-glatt(.03,.14,u));P.kw+=.13*q;P.hx-=26*q;P.ky+=16*q;P.anx-=22*q;P.any-=46*q;P.afy+=30*q}}
+if(u>.02){var R={},k;for(k in BREMSE)R[k]=BREMSE[k];q=glatt(.03,.2,u);var Z=exp(-u*3.2);R.fnx+=5*sin(u*88)*Z;R.ffx+=5*sin(u*88+2)*Z;R.ky+=4*sin(u*95)*Z;P=P?blend(P,R,q):R;/* Zipfel fliegen erst nach vorn und fallen dann */P.zw=mix(-2.93,-1.15,glatt(.05,.3,u));P.zf=.32;P.zp=u*30;
+if(u>.36){q=glatt(.36,.66,u);var V=blend(P,atem(u),q),e=sin(PI*eng((u-.5)/.4))*(u<.9?1:0);V.ky+=20*e;V.kx+=16*e;V.sy-=.04*e;V.sx+=.03*e;V.zw=mix(-1.15,-3.7,glatt(.36,.7,u))+.35*sin((u-.7)*9)*exp(-Math.max(0,u-.7)*3)*(u>.7?1:0);V.zf=mix(.32,.05,glatt(.4,1,u));P=V}}
+return P}
+/* wann(s): Sekunde zu einer Strecke. Liefert alle Staubstoesse eines Laufs */
+function stoesse(wann,T,weg){var E=[[-478/kpm,.02,1,1],[-430/kpm,.07,.9,1],[-250/kpm,wann(1.0),1,1]],f,q,i;for(f=1;f<phiD+.02;f+=.5){q=bei(f+STAND*.9);if(q<D+.2)E.push([bei(f)+(mix(-262,-372,tief(bei(f)))+30)/kpm,wann(q),.62+.3*tief(q),1])}for(i=0;i<9;i++){q=.09+i*.05;E.push([weg(T+q)+(i%2?-150:-70)/kpm,T+q,.95-.075*i,-.55])}return E}
+return{D:D,kpm:kpm,L:L,phi:phi,bei:bei,bild:bild,stoesse:stoesse}}
+/* Verschnaufen: der ganze Koerper pumpt */
+function atem(u){var a=sin(u*2*PI*1.35),P={},k;for(k in ATEM)P[k]=ATEM[k];P.ky+=11*a;P.hy+=5*a;P.sy=1-.022*a;P.sx=1+.016*a;P.any+=5*a;P.afy+=5*a;P.lid+=.05*a;P.zw+=.06*sin(u*8.5-1);return P}
+function platz(z){var a=sin(z*2*PI*.32),P={},k,b=(z%4.3)/.16;for(k in PLATZ)P[k]=PLATZ[k];P.ky+=5*a;P.hy+=7*a;P.sy=1-.01*a;P.zw+=.07*sin(z*2.1);P.zf=.07;P.zp=z*3;P.lid=b<1?sin(PI*b)*.93:0;return P}
+function fertig(z){var a=eng((z-.25)/.5),P={},k;for(k in FERTIG)P[k]=FERTIG[k];P.ky+=2.2*sin(z*74)*a;P.hy+=3*sin(z*67+1)*a;P.hx-=8*glatt(.2,1.2,z);P.zw+=.05*sin(z*9);P.zp=z*4;return P}
+function sauer(z){var P={},k,a=sin(z*2*PI*.42),n=z<1.6&&z>.35?sin((z-.35)*2*PI*1.6)*sin(PI*(z-.35)/1.25):0,b=(z%3.7)/.17;for(k in SAUER)P[k]=SAUER[k];P.ky+=5*a;P.sy=1-.012*a;P.sx=1+.008*a;P.gx+=30*n;P.kw=.05*n;P.any+=3*a;P.afy+=3*a;P.zw+=.05*sin(z*2.4)-.16*n;P.lid=b<1?mix(.1,.95,sin(PI*b)):.1;return P}
+/* Freudensprung: in die Hocke, hoch, landen */
+function jubel(z){var T=.72,x=(z%T)/T,P,h;if(x<.2){P=blend(JUBEL,HOCKE,sin(PI*.5*x/.2));P.hoch=0}else if(x<.32){P=blend(HOCKE,JUBEL,glatt(.2,.32,x));P.hoch=0}else{h=(x-.32)/.68;P=blend(JUBEL,JUBEL,1);P={};for(var k in JUBEL)P[k]=JUBEL[k];P.hoch=4*h*(1-h)*150;P.sy=1+.05*(1-2*h);P.sx=1-.03*(1-2*h);P.any-=46*sin(PI*h);P.afy-=46*sin(PI*h);P.fny-=26*sin(PI*h);P.ffy-=26*sin(PI*h);P.zw=-2.7-1.1*(h-.5)}P.zp=z*14;P.kw=.05*sin(PI*z/T);return P}
+
+/* Rueckweg zum Start: ducken und umdrehen, losflitzen, abbremsen, umdrehen und in den Block. von/nach: Koerpermitte */
+var HEIM=.92;function heim(q,A,von,nach){var x=von,b=1,d=1,v=0,P;
+if(q<.17){b=mix(1,-1,glatt(.02,.15,q));P=blend(A,HOCKE2,glatt(0,.12,q))}
+else if(q<.6){var u=(q-.17)/.35,w=eng(u),e=w<.5?4*w*w*w:1-4*(1-w)*(1-w)*(1-w);x=mix(von,nach,e);b=-1;v=u<1?sin(PI*w):0;d=1+.75*v*v;P=blend(HOCKE2,lauf({phi:.62+q*5.2,s:(.62+q*5.2)*3,kpm:281,bei:function(f){return f*3},tief:.7}),glatt(.17,.22,q));P=blend(P,BREMSE,glatt(.46,.56,q))}
+else{x=nach;b=mix(-1,1,glatt(.66,.8,q));P=blend(blend(BREMSE,HOCKE2,glatt(.6,.72,q)),PLATZ,glatt(.74,HEIM,q))}
+return[P,x,b,d,v]}
+var HOCKE2=pose({kx:-228,ky:-360,kw:.08,hx:-400,hy:-226,hr:170,fnx:-430,ffx:-210,knn:120,knf:110,snx:-170,sny:140,anx:-560,any:-190,ean:60,sfx:120,sfy:150,afx:20,afy:-230,eaf:60,zw:-2.7,zf:.2});
+/* Tempostriche hinter dem Koerper, nur auf dem Rueckweg */
+function striche(g,x0,L,v,st){if(v<.08)return;g.save();[[-590,13,.8,0],[-470,20,1,1],[-330,15,.72,0],[-215,22,.95,1],[-95,12,.6,0]].forEach(function(s){var l=L*s[2]*v;g.fillStyle=s[3]?FARBE:CREME;g.globalAlpha=.9;g.beginPath();g.moveTo(x0,s[0]-s[1]*.5-x0*st);g.lineTo(x0+l,s[0]-(x0+l)*st);g.lineTo(x0,s[0]+s[1]*.5-x0*st);g.closePath();g.fill()});g.restore()}
+/* ---------- Schatten und Staub ---------- */
+function schatten(g,P,steig,flach){var st=steig||0,F=flach||1,h=eng((P.hoch||0)/170),luft=eng((-58-max(P.fny,P.ffy))/90),x=(P.kx+P.hx)/2-10,q=1-.35*max(h,luft),f=function(X,Y,a,b,al){g.save();g.translate(X,Y-X*st);g.transform(1,-st,0,1,0,0);g.scale(a,b*F);var v=g.createRadialGradient(0,0,0,0,0,1);v.addColorStop(0,'rgba(2,6,28,'+al+')');v.addColorStop(.55,'rgba(2,6,28,'+al*.56+')');v.addColorStop(1,'rgba(2,6,28,0)');g.fillStyle=v;g.beginPath();g.arc(0,0,1,0,7);g.fill();g.restore()};
+f(x,6,330*(.8+.2*q),66*q,.74*q);[[P.fnx,P.fny,12],[P.ffx,P.ffy,-6]].forEach(function(b){var u=eng(1-(-58-b[1])/70)*(1-h);if(u>.02)f(b[0]+22,b[2],104,26,.7*u)})}
+function zufall(i){var x=sin(i*127.1+3.7)*43758.5;return x-Math.floor(x)}
+/* e: Liste [Weltmeter, Sekunde, Staerke, Richtung]; t Sekunde jetzt; g steht auf dem Punkt s */
+function staub(g,e,s,t,kpm,st){g.save();g.fillStyle='#D3E0FB';g.beginPath();e.forEach(function(v,i){var a=(t-v[1])/(.3+.2*v[2]);if(a<=0||a>=1)return;for(var j=0;j<5;j++){var z=zufall(i*7+j),w=zufall(i*13+j*3+1),X=(v[0]-s)*kpm-v[3]*((j-1.5)*15+(20+120*w)*v[2]*Math.pow(a,.5)),Y=-10-(8+92*z*z)*v[2]*Math.pow(a,.6),r=(26+30*w)*(.42+.58*v[2])*sin(PI*Math.pow(a,.42))*(j%2?.8:1.05);if(r<1.5)continue;g.moveTo(X+r,Y-X*st);g.arc(X,Y-X*st,r,0,7)}});g.fill();g.restore()}
+return{male:male,heim:heim,HEIM:HEIM,striche:striche,schatten:schatten,staub:staub,lauf:lauf,STAND:STAND,ablauf:ablauf,platz:platz,fertig:fertig,atem:atem,sauer:sauer,jubel:jubel,posen:{PLATZ:PLATZ,FERTIG:FERTIG,BREMSE:BREMSE,ATEM:ATEM,STEH:STEH,SAUER:SAUER,JUBEL:JUBEL,HOCKE:HOCKE},blend:blend,glatt:glatt,mix:mix,eng:eng}
+})();</script>
+<script>(function(){
+var O={"lang":{"start":[0.20907,0.68331],"ziel":[0.71435,0.55282],"m":12.5},"kurz":{"start":[0.29649,0.65694],"ziel":[0.69498,0.58023],"m":6.75}},R=Rushie,$=function(s){return document.querySelector(s)},b=document.body,feld=$('.bahn'),spur=$('.spur'),g=spur.getContext('2d'),film=$('.film'),l=film.getContext('2d'),los=$('.los'),lt=$('.los .lt'),erg=$('.erg'),zb=$('.zeitbild'),hoch=matchMedia('(max-width:760px),(orientation:portrait),(max-height:480px)');
+var zust='ruhe',T=2.5,t0=0,hand=null,uhr=0,TAU=.28,AUS=.3,HALT=.72,laune='',seit=performance.now(),vor=null,bildT=null,E=[],zur=0,von=0,letzt=null;
+var de=function(d,e){return '<span class="de">'+d+'</span><span class="en">'+e+'</span>'},z=function(s){var x=s.toFixed(2);return de(x.replace('.',','),x)};
+/* ---------- Masse ---------- */
+var M={};
+function messen(){var o=hoch.matches?O.kurz:O.lang,B=feld.offsetWidth,H=feld.offsetHeight,d=Math.min(devicePixelRatio||1,3),k=B*(hoch.matches?3.62/43.4:7.7/148)*1.89/685,sx=o.start[0]*B,sy=o.start[1]*H,zx=o.ziel[0]*B,zy=o.ziel[1]*H,pm=(zx-sx)/o.m,st=(sy-zy)/(zx-sx),w=$('.live').offsetWidth,h=$('.live').offsetHeight,x0=Math.floor(sx-900*k),x1=Math.ceil(zx+1.8*pm+440*k),y0=Math.floor(zy-1.8*pm*st-1010*k),y1=Math.ceil(sy+900*k*st+170*k);
+M={D:o.m,k:k,d:d,sx:sx-x0,sy:sy-y0,pm:pm,st:st,A:R.ablauf(o.m,pm/k,hoch.matches?4.385:5.885),w:w,h:h,k2:w*.1435*1.89/685};M.F=R.ablauf(o.m,w*.1206/M.k2,hoch.matches?4.385:5.885);
+spur.style.cssText='left:'+x0+'px;top:'+y0+'px;width:'+(x1-x0)+'px;height:'+(y1-y0)+'px';spur.width=(x1-x0)*d;spur.height=(y1-y0)*d;film.width=Math.round(w*d);film.height=Math.round(h*d);E=M.A.stoesse(wann,T,weg)}
+function weg(t){var D=M.D,v=D/(T-TAU*(1-Math.exp(-T/TAU)));if(t<=0)return 0;if(t<=T)return v*(t-TAU*(1-Math.exp(-t/TAU)));return D+v*(1-Math.exp(-T/TAU))*AUS*(1-Math.exp(-(t-T)/AUS))}
+function wann(s){var a=0,c=T+2,m,i;for(i=0;i<30;i++){m=(a+c)/2;if(weg(m)<s)a=m;else c=m}return a}
+/* ---------- Figur ---------- */
+function figur(n){var q=(n-seit)/1000,t=(n-t0)/1000,P,s=0;
+if(zust=='ruhe')P=R.platz(RUHIG?1:q+1);else if(zust=='bereit')P=R.fertig(RUHIG?.2:q);else{s=weg(t);P=M.A.bild(s,t,t-T);if(zust=='ergebnis'&&laune)P=laune=='jubel'?R.blend(P,R.jubel(RUHIG?.5:q),R.glatt(0,.13,q)):R.blend(P,R.sauer(RUHIG?.3:q),R.glatt(0,.34,q))}
+if(vor&&!s){P=R.blend(vor,P,R.glatt(0,.32,q));if(q>.32)vor=null}M.P=P;return[P,s,t]}
+/* auf dem Rueckweg wird gespiegelt und in Laufrichtung gedehnt */
+function rueckweg(n){var q=(n-zur)/1000,k=M.k*M.d,f=R.heim(q,letzt,von,-300),b=f[2]*f[3],x=f[1]+330*b,sx=Math.abs(b)<.42?(b<0?-.42:.42):b;g.setTransform(k,0,0,k,(M.sx+f[1]*M.k)*M.d,(M.sy-f[1]*M.k*M.st)*M.d);R.striche(g,200,1900,f[4],M.st);
+var e=[[von*M.k/M.pm+.6,.15,1,-1],[von*M.k/M.pm-.2,.19,.9,-1],[-1.6,.47,.9,.6],[-1.9,.53,.7,.6]];g.setTransform(k,0,0,k,M.sx*M.d,M.sy*M.d);R.staub(g,e,0,q,M.pm/M.k,M.st);
+g.setTransform(k*sx,0,0,k,(M.sx+(f[1]+330*sx)*M.k)*M.d,(M.sy-f[1]*M.k*M.st)*M.d);var st=M.st*sx;R.schatten(g,f[0],st);R.male(g,f[0],st);M.P=f[0]}
+function zeichne(n){var d=M.d,k=M.k*d,f,s;g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,spur.width,spur.height);if(zur&&n-zur>=R.HEIM*1000){zur=0;vor=M.P;seit=n}if(zur)return rueckweg(n);f=figur(n);s=f[1];g.setTransform(k,0,0,k,(M.sx+s*M.pm)*d,(M.sy-s*M.pm*M.st)*d);
+R.schatten(g,f[0],M.st);if(s&&!RUHIG)R.staub(g,E,s,f[2],M.pm/M.k,M.st);R.male(g,f[0],M.st);
+/* der Blick des iPhones: feste Kamera an der Ziellinie */
+if(zust=='lauf'||zust=='film'||bildT!=M.gezeigt){var t=bildT==null?f[2]:bildT;s=weg(t);l.setTransform(1,0,0,1,0,0);l.clearRect(0,0,film.width,film.height);k=M.k2*d;l.setTransform(k,0,0,k,M.w*(.5+(s-M.D)*.1206)*d,M.h*.774*d);var F=M.F.bild(s,t,t-T);R.schatten(l,F,0,.5);R.male(l,F,0);M.gezeigt=bildT}}
+var lief=0,da=1;
+function takt(n){lief=0;if(window.SPIEL&&SPIEL.halt)return;if(zust=='lauf'&&(n-t0)/1000>=T+HALT)fertig();zeichne(n);weiter()}
+function weiter(){var m=zust=='lauf'||zust=='film';if(!lief&&(da||m)&&(!RUHIG||m||performance.now()-seit<900))lief=requestAnimationFrame(takt)}
+if(window.IntersectionObserver)new IntersectionObserver(function(e){da=e[e.length-1].isIntersecting;weiter()}).observe(spur);
+/* ---------- Spiel ---------- */
+function modus(m){zust=m;seit=performance.now();b.classList.toggle('bereit',m=='bereit');b.classList.toggle('rennt',m=='lauf');b.classList.toggle('danach',m=='ergebnis');if(m!='film')b.classList.remove('gedrueckt');weiter()}
+function knopf(d,e){lt.innerHTML=de(d,e)}
+function frage(){erg.innerHTML='<strong>'+de('Stopp ihn von Hand','Stop him by hand')+'</strong><small>'+de('Drück genau dann, wenn Rushie die Ziellinie erreicht.','Press the moment Rushie reaches the finish line.')+'</small>'}
+function start(){if(hoch.matches){var o=feld.getBoundingClientRect().top+scrollY,u=$('.zeit').getBoundingClientRect().top+scrollY,y=Math.max(0,Math.min(o,u-innerHeight+8));if(scrollY<y-4||scrollY>o)scrollTo({top:y,behavior:'smooth'})}b.classList.remove('fest');b.classList.add('an');hand=null;laune='';bildT=null;vor=M.P;zur=0;if(zust=='ergebnis'&&!RUHIG){letzt=M.P;von=weg((performance.now()-t0)/1000)*M.pm/M.k-330;zur=performance.now()}modus('bereit');l.setTransform(1,0,0,1,0,0);l.clearRect(0,0,film.width,film.height);knopf('Warte','Wait');erg.innerHTML='<strong>'+de('Auf die Plätze','On your marks')+'</strong><small>'+de('Gleich rennt er los.','He’s about to go.')+'</small>';T=2.05+Math.random()*.95;if(hoch.matches)T-=.4;E=M.A.stoesse(wann,T,weg);clearTimeout(uhr);uhr=setTimeout(function(){requestAnimationFrame(function(t){t0=t;vor=null;modus('lauf');knopf('Stopp','Stop');erg.innerHTML='<strong>'+de('Fertig, los!','Go!')+'</strong><small>'+de('Jetzt auf die Ziellinie achten.','Watch the finish line.')+'</small>'})},(zur?R.HEIM*1000+650:950)+Math.random()*(zur?800:1100))}
+function stopp(e){var n=performance.now(),q=e&&e.timeStamp;if(!q||Math.abs(n-q)>250)q=n;if(hand==null){hand=(q-t0)/1000;b.classList.remove('rennt');b.classList.add('gedrueckt');lt.innerHTML=z(hand);erg.innerHTML='<strong>'+de('Gestoppt','Stopped')+'</strong><small>'+de('Und was sagt das Video?','And what does the video say?')+'</small>'}}
+/* das iPhone spult zurueck, bis die Brust auf der Linie ist */
+function fertig(){modus('film');var r=[.62,.34,.19,.08,0],i=0;(function rueck(){bildT=T+r[i];if(++i<r.length)uhr=setTimeout(rueck,130);else{zb.innerHTML=z(T);b.classList.add('fest');uhr=setTimeout(schluss,140)}})()}
+function schluss(){var d=hand==null?null:(Math.round(hand*100)-Math.round(T*100))/100,a=Math.abs(d),t;laune=d==null?'sauer':a<=.08?'jubel':'';modus('ergebnis');knopf('Nochmal','Again');
+if(d==null){erg.innerHTML='<strong>'+de('Nicht gestoppt','Not stopped')+'</strong><small>'+de('Rushie war schneller als dein Finger.','Rushie was faster than your finger.')+'</small>';return}
+t=a<=.02?de('Respekt. Schaffst du das nochmal?','Respect. Can you do it again?'):a<=.08?de('Stark. Aber verlassen willst du dich darauf nicht.','Strong. But you wouldn’t want to rely on it.'):d<-.35?de('Da war er noch unterwegs.','He was still on his way.'):de('Genau dafür gibt es Provarun.','That’s exactly what Provarun is for.');
+erg.innerHTML='<strong><em>'+z(a)+' s '+(a?d<0?de('zu früh','too early'):de('zu spät','too late'):de('daneben','off'))+'</em></strong><small>'+de('Deine Hand','Your hand')+' '+z(hand)+' s, '+de('im Video','on video')+' '+z(T)+' s.<br>'+t+'</small>'}
+function druck(e){if(zust=='ruhe'||zust=='ergebnis')start();else if(zust=='bereit'){clearTimeout(uhr);vor=M.P;modus('ruhe');b.classList.remove('an');knopf('Los!','Go!');erg.innerHTML='<strong>'+de('Fehlstart','False start')+'</strong><small>'+de('Das warst du, nicht Rushie. Nochmal.','That was you, not Rushie. Try again.')+'</small>'}else if(zust=='lauf')stopp(e)}
+var sperre=0;los.addEventListener('pointerdown',function(e){if(!e.button&&(zust=='bereit'||zust=='lauf')){sperre=performance.now()+900;druck(e)}});los.addEventListener('click',function(e){if(performance.now()>sperre&&(zust=='ruhe'||zust=='ergebnis'))druck(e)});
+addEventListener('pointerdown',function(e){if(zust=='lauf'&&!e.target.closest('a,button'))stopp(e)});addEventListener('keydown',function(e){if(e.repeat||(e.key!=' '&&!(e.key=='Enter'&&e.target==los)))return;if(e.target.closest&&e.target.closest('a,[data-sprache]'))return;e.preventDefault();sperre=performance.now()+500;druck(e)});
+addEventListener('pageshow',function(e){if(e.persisted&&zust!='ruhe'){clearTimeout(uhr);zur=0;vor=null;modus('ruhe');b.classList.remove('an','fest');knopf('Los!','Go!');frage()}});
+function neu(){messen();zeichne(performance.now())}if(window.ResizeObserver)new ResizeObserver(neu).observe(feld);else addEventListener('resize',neu);
+frage();neu();weiter();window.SPIEL={get z(){return zust},get T(){return T},get hand(){return hand},get t(){return (performance.now()-t0)/1000},get P(){return M.P},get M(){return M},
+/* nur zum Pruefen: Bild anhalten bei Sekunde t */
+heim:function(q){SPIEL.halt=1;zust='bereit';var n=performance.now();letzt=q?letzt||R.sauer(1):M.P;von=(M.D+1.65)*M.pm/M.k-330;zur=n-q*1000;b.classList.add('an');zeichne(n)},
+zeig:function(m,t,D,q,la){zur=0;SPIEL.halt=1;if(D)T=D;E=M.A.stoesse(wann,T,weg);zust=m;var n=performance.now();t0=n-t*1000;seit=n-(q||0)*1000;laune=la||'';b.classList.add('an');bildT=null;vor=null;zeichne(n)}};
+})();</script>
+<script>
+(function(){var h=document.documentElement,b=document.querySelector('.buehne'),s=document.querySelector('.schirm'),MQ='(max-width:760px),(orientation:portrait),(max-height:480px)';
+function ziele(){document.querySelectorAll('[data-hde]').forEach(function(a){a.href=a.getAttribute('data-h'+h.lang)})}addEventListener('sprache',ziele);ziele();
+/* Ankunft: der Schirm des fliegenden iPhones ist der Schirm auf dem Stativ. Die ganze Buehne wird so verzerrt, dass beide deckungsgleich sind, und faehrt dann zurueck */
+function nah(q){var f=parseFloat(getComputedStyle(h).fontSize),r=b.getBoundingClientRect(),c=getComputedStyle(s),x=parseFloat(c.left),y=parseFloat(c.top),w=s.offsetWidth,k=s.offsetHeight,t=-Math.tan(7.105*Math.PI/180)*w;
+if(matchMedia(MQ).matches){/* hochkant: so nah, dass der Laeufer in der Mitte steht */var g=Math.max(innerWidth/w,innerHeight/k)*1.14,X=innerWidth/2-w*g*.352,Y=innerHeight/2-k*g*.45;q=[X,Y,X+w*g,Y,X,Y+k*g]}else q=[q[2],q[3],q[4],q[5],q[0],q[1]];
+var C=(q[4]-q[0])/k,D=(q[5]-q[1])/k,A=(q[2]-q[0]-t*C)/w,B=(q[3]-q[1]-t*D)/w;return'matrix('+[A,B,C,D,q[0]-r.left-A*x-C*y,q[1]-r.top-B*x-D*y].map(function(v){return+v.toFixed(5)}).join(',')+')'}
+if(KOMMT=='handy'&&window.Deck&&Deck.d){h.classList.add('ankunft');scrollTo(0,0);var los=0,ab=function(){if(los)return;los=1;var N=nah(Deck.jetzt()),a=b.animate([{transform:N},{transform:N}],{duration:9e4,fill:'forwards'});Deck.weg(300);setTimeout(function(){a.cancel();b.animate([{transform:N},{transform:'none'}],{duration:1500,easing:'cubic-bezier(.5,0,.12,1)'});setTimeout(function(){h.classList.remove('ankunft','geflogen')},1000)},130)};
+Promise.all([].map.call(document.querySelectorAll('.platte img,.ui.'+h.lang),function(i){return i.decode?i.decode().catch(function(){}):0})).then(ab);setTimeout(ab,2600)}
+if(window.Deck){Deck.heim('handy',function(weiter){document.body.classList.remove('an','fest');var y=scrollY;h.classList.add('ankunft');if(y)scrollTo(0,0);b.animate([{transform:y?'translateY('+-y+'px)':'none'},{transform:nah(Deck.mass('handy').q)}],{duration:620,easing:'cubic-bezier(.5,0,.3,1)',fill:'forwards'});setTimeout(weiter,480)});Deck.wieder=function(){h.classList.remove('ankunft');b.getAnimations().forEach(function(a){a.cancel()})}}
+})();
+</script></body></html>
